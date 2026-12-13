@@ -1,0 +1,50 @@
+experiment: EXP-007
+data:
+  split: dev
+  levels:                       # processed in this order; inside a level, data/metadata.csv order (= EXP-004 / EXP-005)
+    illumination: 5             # expected images (EXP-004 track)
+    page: 6                     # expected images (EXP-005 track)
+  # predictions.json: image ids 1-5 = EXP-004 ids 1-5, ids 6-11 = EXP-005 ids 1-6 (+5);
+  # predictions_illumination.json / predictions_page.json: exactly the EXP-004 / EXP-005 image ids.
+
+# Stage 1: human figure only, identical to EXP-004/005 (scripts/segment_config.yaml)
+yoloe:
+  weights: yoloe-26s-seg.pt        # checked against configs/models.yaml families.yoloe.allowed
+  weights_cache: /content/weights  # local disk, not Drive
+  prompts:
+    human figure: [human figure, person]
+  predict: {conf: 0.15, iou: 0.5, imgsz: 1024, device: cpu, retina_masks: false}
+
+# Stage 2: boxes for animal / plant / architecture from Florence-2 phrase grounding
+florence:
+  model: microsoft/Florence-2-base   # checked against configs/models.yaml families.vlm.allowed
+  revision: 5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac  # HF commit used (cache: ~/.cache/huggingface, local disk)
+  task: <CAPTION_TO_PHRASE_GROUNDING>
+  # one call per image with all phrases joined as "p1. p2. ..." (OPEN_VOCABULARY_DETECTION per phrase
+  # costs ~15 s per phrase on this 2-core CPU = ~165 s/img, so it was not used; see probe_florence.py)
+  phrases:          # label: phrases; every label must exist in configs/labels.txt (checked at run time)
+    animal: [donkey, horse, bird, animal]
+    plant: [tree, plant, flower]
+    architecture: [building, column, arch, architecture]
+  generate: {max_new_tokens: 1024, num_beams: 3, do_sample: false}  # model-card defaults
+  device: cpu
+  dtype: float32
+  score: 0.5        # Florence-2 gives no confidence; every Florence detection gets this fixed COCO score
+
+# Stage 3: one MobileSAM mask per kept Florence box
+sam:
+  weights: mobile_sam.pt           # checked against configs/models.yaml families.sam.allowed
+  weights_cache: /content/weights
+  device: cpu
+  multimask_output: false          # one mask per box prompt (ultralytics SAM default, not passed explicitly)
+
+postprocessing:
+  phrase_to_label: from florence.phrases above; phrases returned by the model that are not listed are dropped and logged
+  max_box_area_frac: 0.5           # drop Florence boxes whose area > 50% of the image area (EXP-006 page-wide boxes), before SAM
+  label_nms_iou: 0.5               # per-label greedy NMS on Florence boxes before SAM; equal scores -> earlier phrase in the list wins
+  yoloe_label_nms_iou: 0.5         # per-label NMS on YOLOE human figure detections (unchanged from EXP-004/005)
+  bbox: tight box of the SAM mask (Florence box kept in field grounding_box); if the mask is empty the Florence box is kept
+torch_threads: null                # tested 2 threads in a smoke run: no speed-up (the container behaves as 1 core); torch default kept
+overlays: live (results/EXP-007/overlays/<image_id>.jpg written right after each image; run_log.csv row flushed at the same time); gray boxes = Florence boxes dropped by max_box_area_frac
+changed_vs_previous: "vs EXP-004/EXP-005 (= scripts/segment.py): human figure unchanged (YOLOE, same prompts and thresholds); animal/plant/architecture no longer from YOLOE but from Florence-2-base phrase grounding boxes segmented by MobileSAM box prompts, with a 50% max box area filter and per-label NMS 0.5"
+feedback_source: results/EXP-006/eval/recommendation.md

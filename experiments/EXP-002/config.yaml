@@ -1,0 +1,16 @@
+experiment: EXP-002
+data: {split: dev, level: illumination, expected_images: 5}
+model:
+  family: yoloe
+  weights: yoloe-26s-seg.pt        # defaults.detector in configs/models.yaml
+  weights_cache: /content/weights  # local disk, not Drive
+prompts: [human figure, animal, plant, architecture]  # exact text prompts; run.py stops if they differ from configs/labels.txt
+predict:
+  conf: 0.15
+  iou: 0.5
+  imgsz: 1024
+  device: cpu
+  retina_masks: false  # masks at inference size (1024), polygons scaled to original pixels; avoids N x 24 Mpx masks in RAM
+postprocessing: none (model output only)
+changed_vs_previous: none (baseline)
+feedback_source: none

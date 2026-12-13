@@ -1,0 +1,27 @@
+# Default configuration of scripts/segment.py (the promoted pipeline).
+# Source: identical settings of EXP-004 (illumination level) and EXP-005 (page level),
+# selected as best on both tracks (results/EXP-005/eval/recommendation.md,
+# results/EXP-006/eval/recommendation.md). EXP-006 (conf 0.05 + label_min_score) was rejected.
+name: segment
+source_experiments: [EXP-004, EXP-005]
+source_configs: [experiments/EXP-004/config.yaml, experiments/EXP-005/config.yaml]
+model:
+  family: yoloe
+  weights: yoloe-26s-seg.pt        # must be in configs/models.yaml families.yoloe.allowed
+  weights_cache: null              # null = <repo>/.weights (git-ignored); or a directory path (relative = to the current dir).
+                                   # The published runs used /content/weights (Colab local disk, not Drive).
+prompts:  # label: text prompts; every label must exist in configs/labels.txt (checked at run time)
+  human figure: [human figure, person]
+  animal: [animal, horse, bird]
+  plant: [plant, tree, flower]
+  architecture: [architecture, building, column]
+predict:
+  conf: 0.15
+  iou: 0.5
+  imgsz: 1024
+  device: cpu
+  retina_masks: false  # masks at inference size, polygons scaled to original pixels
+postprocessing:
+  label_mapping: prompt -> label (from prompts above)
+  label_nms_iou: 0.5   # NMS per label after mapping prompts to labels
+  label_min_score: {}  # none (EXP-006's per-label minimum score was rejected)

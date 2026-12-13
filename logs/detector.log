@@ -1,0 +1,256 @@
+2026-12-04T12:36:45+00:00 uv add 'clip @ git+https://github.com/ultralytics/CLIP.git' (text encoder dependency of YOLOE, missing)
+Resolved 137 packages in 2.30s
+   Updating https://github.com/ultralytics/CLIP.git (HEAD)
+    Updated https://github.com/ultralytics/CLIP.git (7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40)
+   Building clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40
+      Built clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40
+Prepared 5 packages in 2.72s
+Installed 5 packages in 15ms
+ + clip==1.0 (from git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40)
+ + ftfy==6.3.1
+ + regex==2026.12.2
+ + tqdm==4.70.1
+ + wcwidth==0.9.6
+2026-12-04T12:38:07+00:00 EXP-001 start: python experiments/EXP-001/run.py --config experiments/EXP-001/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/f300911f-1bc6-49a8-94eb-0f8dc89c55e8/scratchpad/smoke out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/f300911f-1bc6-49a8-94eb-0f8dc89c55e8/scratchpad/smoke
+2026-12-04T12:38:07+00:00 EXP-001 images (2): ['LSU1_0010', 'LSU1_0035']; prompts: ['human figure', 'animal', 'plant', 'architecture']
+2026-12-04T12:38:25+00:00 EXP-001 model ready in 15.0s; end2end=False; text_model=mobileclip2:b; rss=987 MB
+2026-12-04T12:38:27+00:00 EXP-001 {'image_id': 'LSU1_0010', 'seconds': 2.174, 'peak_rss_mb': 1152, 'detections': 1}
+2026-12-04T12:38:29+00:00 EXP-001 {'image_id': 'LSU1_0035', 'seconds': 1.465, 'peak_rss_mb': 1237, 'detections': 0}
+2026-12-04T12:38:30+00:00 EXP-001 done: 1 detections in 2 images
+2026-12-04T12:38:37+00:00 EXP-001 start: python experiments/EXP-001/run.py --config experiments/EXP-001/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-001
+2026-12-04T12:38:37+00:00 EXP-001 images (6): ['LSU1_0010', 'LSU1_0035', 'LSU1_0197', 'LSU17_0004', 'LSU29_0007', 'LSU36_0009']; prompts: ['human figure', 'animal', 'plant', 'architecture']
+2026-12-04T12:38:41+00:00 EXP-001 model ready in 2.3s; end2end=False; text_model=mobileclip2:b; rss=981 MB
+2026-12-04T12:38:43+00:00 EXP-001 {'image_id': 'LSU1_0010', 'seconds': 1.712, 'peak_rss_mb': 1124, 'detections': 1}
+2026-12-04T12:38:45+00:00 EXP-001 {'image_id': 'LSU1_0035', 'seconds': 1.56, 'peak_rss_mb': 1270, 'detections': 0}
+2026-12-04T12:38:48+00:00 EXP-001 {'image_id': 'LSU1_0197', 'seconds': 2.487, 'peak_rss_mb': 1293, 'detections': 3}
+2026-12-04T12:38:51+00:00 EXP-001 {'image_id': 'LSU17_0004', 'seconds': 1.798, 'peak_rss_mb': 1264, 'detections': 0}
+2026-12-04T12:38:53+00:00 EXP-001 {'image_id': 'LSU29_0007', 'seconds': 1.099, 'peak_rss_mb': 1145, 'detections': 0}
+2026-12-04T12:38:54+00:00 EXP-001 {'image_id': 'LSU36_0009', 'seconds': 1.078, 'peak_rss_mb': 1099, 'detections': 0}
+2026-12-04T12:38:54+00:00 EXP-001 done: 4 detections in 6 images
+2026-12-04T12:38:57+00:00 EXP-002 start: python experiments/EXP-002/run.py --config experiments/EXP-002/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-002
+2026-12-04T12:38:57+00:00 EXP-002 images (5): ['LSU1_0030', 'LSU1_0096', 'LSU1_0110', 'LSU1_0130', 'LSU1_0160']; prompts: ['human figure', 'animal', 'plant', 'architecture']
+2026-12-04T12:39:01+00:00 EXP-002 model ready in 2.5s; end2end=False; text_model=mobileclip2:b; rss=981 MB
+2026-12-04T12:39:03+00:00 EXP-002 {'image_id': 'LSU1_0030', 'seconds': 2.426, 'peak_rss_mb': 1123, 'detections': 2}
+2026-12-04T12:39:07+00:00 EXP-002 {'image_id': 'LSU1_0096', 'seconds': 2.236, 'peak_rss_mb': 1230, 'detections': 6}
+2026-12-04T12:39:09+00:00 EXP-002 {'image_id': 'LSU1_0110', 'seconds': 1.806, 'peak_rss_mb': 1272, 'detections': 2}
+2026-12-04T12:39:12+00:00 EXP-002 {'image_id': 'LSU1_0130', 'seconds': 1.553, 'peak_rss_mb': 1275, 'detections': 5}
+2026-12-04T12:39:14+00:00 EXP-002 {'image_id': 'LSU1_0160', 'seconds': 1.586, 'peak_rss_mb': 1274, 'detections': 0}
+2026-12-04T12:39:15+00:00 EXP-002 done: 15 detections in 5 images
+2026-12-04T12:43:17+00:00 EXP-003 start: python experiments/EXP-003/run.py --config experiments/EXP-003/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/f300911f-1bc6-49a8-94eb-0f8dc89c55e8/scratchpad/smoke-EXP-003 out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/f300911f-1bc6-49a8-94eb-0f8dc89c55e8/scratchpad/smoke-EXP-003
+2026-12-04T12:43:17+00:00 EXP-003 images (2): ['LSU1_0010', 'LSU1_0035']; prompts: ['human figure', 'animal', 'plant', 'architecture']
+2026-12-04T12:43:22+00:00 EXP-003 model ready in 3.2s; end2end=False; text_model=mobileclip2:b; rss=981 MB
+2026-12-04T12:43:25+00:00 EXP-003 {'image_id': 'LSU1_0010', 'seconds': 2.492, 'peak_rss_mb': 1123, 'detections': 3}
+2026-12-04T12:43:27+00:00 EXP-003 {'image_id': 'LSU1_0035', 'seconds': 1.608, 'peak_rss_mb': 1270, 'detections': 3}
+2026-12-04T12:43:28+00:00 EXP-003 done: 6 detections in 2 images
+2026-12-04T12:43:29+00:00 EXP-004 start: python experiments/EXP-004/run.py --config experiments/EXP-004/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/f300911f-1bc6-49a8-94eb-0f8dc89c55e8/scratchpad/smoke-EXP-004 out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/f300911f-1bc6-49a8-94eb-0f8dc89c55e8/scratchpad/smoke-EXP-004
+2026-12-04T12:43:29+00:00 EXP-004 images (2): ['LSU1_0030', 'LSU1_0096']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]
+2026-12-04T12:43:34+00:00 EXP-004 model ready in 1.7s; end2end=False; text_model=mobileclip2:b; rss=975 MB
+2026-12-04T12:43:36+00:00 EXP-004 {'image_id': 'LSU1_0030', 'seconds': 1.971, 'peak_rss_mb': 1117, 'detections': 6, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:43:39+00:00 EXP-004 {'image_id': 'LSU1_0096', 'seconds': 2.227, 'peak_rss_mb': 1219, 'detections': 9, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:43:40+00:00 EXP-004 done: 15 detections in 2 images; 0 removed by per-label NMS
+2026-12-04T12:43:53+00:00 EXP-003 start: python experiments/EXP-003/run.py --config experiments/EXP-003/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-003
+2026-12-04T12:43:53+00:00 EXP-003 images (6): ['LSU1_0010', 'LSU1_0035', 'LSU1_0197', 'LSU17_0004', 'LSU29_0007', 'LSU36_0009']; prompts: ['human figure', 'animal', 'plant', 'architecture']
+2026-12-04T12:43:58+00:00 EXP-003 model ready in 2.6s; end2end=False; text_model=mobileclip2:b; rss=981 MB
+2026-12-04T12:44:00+00:00 EXP-003 {'image_id': 'LSU1_0010', 'seconds': 1.718, 'peak_rss_mb': 1123, 'detections': 3}
+2026-12-04T12:44:02+00:00 EXP-003 {'image_id': 'LSU1_0035', 'seconds': 1.526, 'peak_rss_mb': 1224, 'detections': 3}
+2026-12-04T12:44:05+00:00 EXP-003 {'image_id': 'LSU1_0197', 'seconds': 1.871, 'peak_rss_mb': 1288, 'detections': 3}
+2026-12-04T12:44:07+00:00 EXP-003 {'image_id': 'LSU17_0004', 'seconds': 1.613, 'peak_rss_mb': 1276, 'detections': 1}
+2026-12-04T12:44:09+00:00 EXP-003 {'image_id': 'LSU29_0007', 'seconds': 1.575, 'peak_rss_mb': 1166, 'detections': 2}
+2026-12-04T12:44:11+00:00 EXP-003 {'image_id': 'LSU36_0009', 'seconds': 1.48, 'peak_rss_mb': 1128, 'detections': 1}
+2026-12-04T12:44:11+00:00 EXP-003 done: 13 detections in 6 images
+2026-12-04T12:44:13+00:00 EXP-004 start: python experiments/EXP-004/run.py --config experiments/EXP-004/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-004
+2026-12-04T12:44:13+00:00 EXP-004 images (5): ['LSU1_0030', 'LSU1_0096', 'LSU1_0110', 'LSU1_0130', 'LSU1_0160']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]
+2026-12-04T12:44:18+00:00 EXP-004 model ready in 1.6s; end2end=False; text_model=mobileclip2:b; rss=977 MB
+2026-12-04T12:44:20+00:00 EXP-004 {'image_id': 'LSU1_0030', 'seconds': 1.738, 'peak_rss_mb': 1120, 'detections': 6, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:44:22+00:00 EXP-004 {'image_id': 'LSU1_0096', 'seconds': 1.501, 'peak_rss_mb': 1214, 'detections': 9, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:44:24+00:00 EXP-004 {'image_id': 'LSU1_0110', 'seconds': 1.963, 'peak_rss_mb': 1276, 'detections': 6, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:44:27+00:00 EXP-004 {'image_id': 'LSU1_0130', 'seconds': 2.147, 'peak_rss_mb': 1280, 'detections': 8, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:44:30+00:00 EXP-004 {'image_id': 'LSU1_0160', 'seconds': 1.754, 'peak_rss_mb': 1274, 'detections': 8, 'removed_by_label_nms': 0}; removed: []
+2026-12-04T12:44:31+00:00 EXP-004 done: 37 detections in 5 images; 0 removed by per-label NMS
+2026-12-08T17:49:20+00:00 EXP-005 start: python experiments/EXP-005/run.py --config experiments/EXP-005/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke5 out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke5
+2026-12-08T17:49:21+00:00 EXP-005 images (2): ['LSU1_0010', 'LSU1_0035']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]
+2026-12-08T17:49:48+00:00 EXP-005 model ready in 7.3s; end2end=False; text_model=mobileclip2:b; rss=1003 MB
+2026-12-08T17:49:51+00:00 EXP-005 {'image_id': 'LSU1_0010', 'seconds': 3.683, 'peak_rss_mb': 1145, 'detections': 1, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:49:52+00:00 EXP-005 [1/2] overlay + run_log row written for LSU1_0010
+2026-12-08T17:49:55+00:00 EXP-005 {'image_id': 'LSU1_0035', 'seconds': 3.135, 'peak_rss_mb': 1232, 'detections': 7, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:49:56+00:00 EXP-005 [2/2] overlay + run_log row written for LSU1_0035
+2026-12-08T17:49:56+00:00 EXP-005 done: 8 detections in 2 images; 0 removed by per-label NMS; 0 removed by per-label min score {}
+2026-12-08T17:50:03+00:00 EXP-006 start: python experiments/EXP-006/run.py --config experiments/EXP-006/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke6 out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke6
+2026-12-08T17:50:03+00:00 EXP-006 images (2): ['LSU1_0030', 'LSU1_0096']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]
+2026-12-08T17:50:11+00:00 EXP-006 model ready in 2.5s; end2end=False; text_model=mobileclip2:b; rss=979 MB
+2026-12-08T17:50:15+00:00 EXP-006 {'image_id': 'LSU1_0030', 'seconds': 3.337, 'peak_rss_mb': 1121, 'detections': 6, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 3}; removed by NMS: []; removed by min score: [('person', 0.1173), ('person', 0.1056), ('person', 0.0634)]
+2026-12-08T17:50:16+00:00 EXP-006 [1/2] overlay + run_log row written for LSU1_0030
+2026-12-08T17:50:20+00:00 EXP-006 {'image_id': 'LSU1_0096', 'seconds': 3.846, 'peak_rss_mb': 1210, 'detections': 12, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 2}; removed by NMS: []; removed by min score: [('person', 0.0981), ('human figure', 0.0554)]
+2026-12-08T17:50:22+00:00 EXP-006 [2/2] overlay + run_log row written for LSU1_0096
+2026-12-08T17:50:22+00:00 EXP-006 done: 18 detections in 2 images; 0 removed by per-label NMS; 5 removed by per-label min score {'human figure': 0.15}
+2026-12-08T17:50:26+00:00 EXP-005 start: python experiments/EXP-005/run.py --config experiments/EXP-005/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-005
+2026-12-08T17:50:26+00:00 EXP-005 images (6): ['LSU1_0010', 'LSU1_0035', 'LSU1_0197', 'LSU17_0004', 'LSU29_0007', 'LSU36_0009']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]
+2026-12-08T17:50:34+00:00 EXP-005 model ready in 2.3s; end2end=False; text_model=mobileclip2:b; rss=982 MB
+2026-12-08T17:50:36+00:00 EXP-005 {'image_id': 'LSU1_0010', 'seconds': 2.609, 'peak_rss_mb': 1124, 'detections': 1, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:50:37+00:00 EXP-005 [1/6] overlay + run_log row written for LSU1_0010
+2026-12-08T17:50:40+00:00 EXP-005 {'image_id': 'LSU1_0035', 'seconds': 2.919, 'peak_rss_mb': 1233, 'detections': 7, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:50:41+00:00 EXP-005 [2/6] overlay + run_log row written for LSU1_0035
+2026-12-08T17:50:47+00:00 EXP-005 {'image_id': 'LSU1_0197', 'seconds': 5.611, 'peak_rss_mb': 1301, 'detections': 3, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:50:48+00:00 EXP-005 [3/6] overlay + run_log row written for LSU1_0197
+2026-12-08T17:50:53+00:00 EXP-005 {'image_id': 'LSU17_0004', 'seconds': 5.077, 'peak_rss_mb': 1303, 'detections': 0, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:50:55+00:00 EXP-005 [4/6] overlay + run_log row written for LSU17_0004
+2026-12-08T17:50:58+00:00 EXP-005 {'image_id': 'LSU29_0007', 'seconds': 2.959, 'peak_rss_mb': 1167, 'detections': 0, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:50:58+00:00 EXP-005 [5/6] overlay + run_log row written for LSU29_0007
+2026-12-08T17:51:01+00:00 EXP-005 {'image_id': 'LSU36_0009', 'seconds': 2.749, 'peak_rss_mb': 1112, 'detections': 0, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:51:01+00:00 EXP-005 [6/6] overlay + run_log row written for LSU36_0009
+2026-12-08T17:51:01+00:00 EXP-005 done: 11 detections in 6 images; 0 removed by per-label NMS; 0 removed by per-label min score {}
+2026-12-08T17:51:03+00:00 EXP-006 start: python experiments/EXP-006/run.py --config experiments/EXP-006/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-006
+2026-12-08T17:51:03+00:00 EXP-006 images (5): ['LSU1_0030', 'LSU1_0096', 'LSU1_0110', 'LSU1_0130', 'LSU1_0160']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]
+2026-12-08T17:51:11+00:00 EXP-006 model ready in 3.5s; end2end=False; text_model=mobileclip2:b; rss=982 MB
+2026-12-08T17:51:15+00:00 EXP-006 {'image_id': 'LSU1_0030', 'seconds': 4.292, 'peak_rss_mb': 1124, 'detections': 6, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 3}; removed by NMS: []; removed by min score: [('person', 0.1173), ('person', 0.1056), ('person', 0.0634)]
+2026-12-08T17:51:17+00:00 EXP-006 [1/5] overlay + run_log row written for LSU1_0030
+2026-12-08T17:51:21+00:00 EXP-006 {'image_id': 'LSU1_0096', 'seconds': 3.857, 'peak_rss_mb': 1234, 'detections': 12, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 2}; removed by NMS: []; removed by min score: [('person', 0.0981), ('human figure', 0.0554)]
+2026-12-08T17:51:22+00:00 EXP-006 [2/5] overlay + run_log row written for LSU1_0096
+2026-12-08T17:51:25+00:00 EXP-006 {'image_id': 'LSU1_0110', 'seconds': 3.606, 'peak_rss_mb': 1279, 'detections': 8, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 2}; removed by NMS: []; removed by min score: [('person', 0.1068), ('person', 0.0616)]
+2026-12-08T17:51:26+00:00 EXP-006 [3/5] overlay + run_log row written for LSU1_0110
+2026-12-08T17:51:32+00:00 EXP-006 {'image_id': 'LSU1_0130', 'seconds': 5.336, 'peak_rss_mb': 1273, 'detections': 9, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 10}; removed by NMS: []; removed by min score: [('person', 0.1347), ('person', 0.1292), ('person', 0.1167), ('person', 0.1083), ('person', 0.0957), ('person', 0.077), ('person', 0.0659), ('person', 0.0643), ('person', 0.0626), ('person', 0.0521)]
+2026-12-08T17:51:33+00:00 EXP-006 [4/5] overlay + run_log row written for LSU1_0130
+2026-12-08T17:51:39+00:00 EXP-006 {'image_id': 'LSU1_0160', 'seconds': 5.228, 'peak_rss_mb': 1280, 'detections': 8, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 3}; removed by NMS: []; removed by min score: [('person', 0.0783), ('person', 0.0619), ('person', 0.0597)]
+2026-12-08T17:51:40+00:00 EXP-006 [5/5] overlay + run_log row written for LSU1_0160
+2026-12-08T17:51:40+00:00 EXP-006 done: 43 detections in 5 images; 0 removed by per-label NMS; 20 removed by per-label min score {'human figure': 0.15}
+2026-12-08T17:57:14+00:00 segment start: python scripts/segment.py --split dev --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/dev_check config=scripts/segment_config.yaml out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/dev_check
+2026-12-08T17:57:14+00:00 segment images (11): ['LSU1_0010', 'LSU1_0030', 'LSU1_0035', 'LSU1_0096', 'LSU1_0110', 'LSU1_0130', 'LSU1_0160', 'LSU1_0197', 'LSU17_0004', 'LSU29_0007', 'LSU36_0009']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]; post-processing: label mapping, per-label NMS iou=0.5, label_min_score={}
+2026-12-08T17:57:21+00:00 segment model yoloe-26s-seg.pt ready in 2.8s; rss=983 MB
+2026-12-08T17:57:25+00:00 segment {'image_id': 'LSU1_0010', 'level': 'page', 'seconds': 3.96, 'peak_rss_mb': 1125, 'detections': 1, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:27+00:00 segment [1/11] overlay + run_log row written for LSU1_0010
+2026-12-08T17:57:31+00:00 segment {'image_id': 'LSU1_0030', 'level': 'illumination', 'seconds': 4.057, 'peak_rss_mb': 1211, 'detections': 6, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:33+00:00 segment [2/11] overlay + run_log row written for LSU1_0030
+2026-12-08T17:57:36+00:00 segment {'image_id': 'LSU1_0035', 'level': 'page', 'seconds': 3.784, 'peak_rss_mb': 1214, 'detections': 7, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:38+00:00 segment [3/11] overlay + run_log row written for LSU1_0035
+2026-12-08T17:57:40+00:00 segment {'image_id': 'LSU1_0096', 'level': 'illumination', 'seconds': 2.289, 'peak_rss_mb': 1282, 'detections': 9, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:41+00:00 segment [4/11] overlay + run_log row written for LSU1_0096
+2026-12-08T17:57:43+00:00 segment {'image_id': 'LSU1_0110', 'level': 'illumination', 'seconds': 2.314, 'peak_rss_mb': 1284, 'detections': 6, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:44+00:00 segment [5/11] overlay + run_log row written for LSU1_0110
+2026-12-08T17:57:46+00:00 segment {'image_id': 'LSU1_0130', 'level': 'illumination', 'seconds': 2.329, 'peak_rss_mb': 1280, 'detections': 8, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:48+00:00 segment [6/11] overlay + run_log row written for LSU1_0130
+2026-12-08T17:57:51+00:00 segment {'image_id': 'LSU1_0160', 'level': 'illumination', 'seconds': 3.805, 'peak_rss_mb': 1281, 'detections': 8, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:53+00:00 segment [7/11] overlay + run_log row written for LSU1_0160
+2026-12-08T17:57:57+00:00 segment {'image_id': 'LSU1_0197', 'level': 'page', 'seconds': 4.468, 'peak_rss_mb': 1304, 'detections': 3, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:57:59+00:00 segment [8/11] overlay + run_log row written for LSU1_0197
+2026-12-08T17:58:02+00:00 segment {'image_id': 'LSU17_0004', 'level': 'page', 'seconds': 2.76, 'peak_rss_mb': 1283, 'detections': 0, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:03+00:00 segment [9/11] overlay + run_log row written for LSU17_0004
+2026-12-08T17:58:04+00:00 segment {'image_id': 'LSU29_0007', 'level': 'page', 'seconds': 1.69, 'peak_rss_mb': 1160, 'detections': 0, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:05+00:00 segment [10/11] overlay + run_log row written for LSU29_0007
+2026-12-08T17:58:06+00:00 segment {'image_id': 'LSU36_0009', 'level': 'page', 'seconds': 1.639, 'peak_rss_mb': 1084, 'detections': 0, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:07+00:00 segment [11/11] overlay + run_log row written for LSU36_0009
+2026-12-08T17:58:07+00:00 segment done: 48 detections in 11 images; 0 removed by per-label NMS; 0 removed by label_min_score {}
+2026-12-08T17:58:18+00:00 segment start: python scripts/segment.py --split eval --out results/FINAL-eval --pre-annotations data/pre_annotations/FINAL-eval config=scripts/segment_config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/FINAL-eval
+2026-12-08T17:58:18+00:00 segment images (5): ['LSU170-766_0006', 'LSU170-766_0007', 'LSU170-766_0016', 'LSU170-766_0020', 'LSU170-766_0021']; prompts: [('human figure', 'human figure'), ('person', 'human figure'), ('animal', 'animal'), ('horse', 'animal'), ('bird', 'animal'), ('plant', 'plant'), ('tree', 'plant'), ('flower', 'plant'), ('architecture', 'architecture'), ('building', 'architecture'), ('column', 'architecture')]; post-processing: label mapping, per-label NMS iou=0.5, label_min_score={}
+2026-12-08T17:58:26+00:00 segment model yoloe-26s-seg.pt ready in 3.8s; rss=983 MB
+2026-12-08T17:58:29+00:00 segment {'image_id': 'LSU170-766_0006', 'level': 'illumination', 'seconds': 3.149, 'peak_rss_mb': 1160, 'detections': 3, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:30+00:00 segment [1/5] overlay + run_log row written for LSU170-766_0006
+2026-12-08T17:58:34+00:00 segment {'image_id': 'LSU170-766_0007', 'level': 'page', 'seconds': 4.003, 'peak_rss_mb': 1271, 'detections': 4, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:36+00:00 segment [2/5] overlay + run_log row written for LSU170-766_0007
+2026-12-08T17:58:40+00:00 segment {'image_id': 'LSU170-766_0016', 'level': 'illumination', 'seconds': 4.317, 'peak_rss_mb': 1273, 'detections': 5, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:42+00:00 segment [3/5] overlay + run_log row written for LSU170-766_0016
+2026-12-08T17:58:45+00:00 segment {'image_id': 'LSU170-766_0020', 'level': 'illumination', 'seconds': 3.463, 'peak_rss_mb': 1250, 'detections': 7, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:46+00:00 segment [4/5] overlay + run_log row written for LSU170-766_0020
+2026-12-08T17:58:49+00:00 segment {'image_id': 'LSU170-766_0021', 'level': 'page', 'seconds': 2.836, 'peak_rss_mb': 1275, 'detections': 4, 'removed_by_label_nms': 0, 'removed_by_label_min_score': 0}; removed by NMS: []; removed by min score: []
+2026-12-08T17:58:50+00:00 segment [5/5] overlay + run_log row written for LSU170-766_0021
+2026-12-08T17:58:50+00:00 segment pre-annotations copied to /content/drive/MyDrive/agentic_project/illuminations-agents/data/pre_annotations/FINAL-eval
+2026-12-08T17:58:50+00:00 segment done: 23 detections in 5 images; 0 removed by per-label NMS; 0 removed by label_min_score {}
+2026-12-08T18:28:05+00:00 EXP-007 start: python experiments/EXP-007/run.py --config experiments/EXP-007/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke
+2026-12-08T18:28:05+00:00 model check: yoloe-26s-seg.pt listed in configs/models.yaml families.yoloe.allowed
+2026-12-08T18:28:05+00:00 model check: microsoft/Florence-2-base listed in configs/models.yaml families.vlm.allowed
+2026-12-08T18:28:05+00:00 model check: mobile_sam.pt listed in configs/models.yaml families.sam.allowed
+2026-12-08T18:28:05+00:00 EXP-007 images (2): [('LSU1_0030', 'illumination'), ('LSU1_0096', 'illumination')]
+2026-12-08T18:28:05+00:00 EXP-007 yoloe prompts: [('human figure', 'human figure'), ('person', 'human figure')]; florence caption: 'donkey. horse. bird. animal. tree. plant. flower. building. column. arch. architecture.'
+2026-12-08T18:28:20+00:00 EXP-007 models ready: yoloe 2.0s, florence 3.9s, sam 0.9s; rss 750 -> 1829 MB with all three loaded; torch threads 1
+2026-12-08T18:28:49+00:00 EXP-007 {'image_id': 'LSU1_0030', 'level': 'illumination', 'seconds': 29.504, 'peak_rss_mb': 2676, 'yoloe_s': 3.232, 'florence_s': 19.533, 'sam_s': 6.74, 'detections': 9, 'yoloe_raw': 6, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 4, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 1, 'sam_masks': 3, 'sam_empty': 0, 'n_human_figure': 6, 'n_animal': 2, 'n_plant': 0, 'n_architecture': 1}
+2026-12-08T18:28:50+00:00 EXP-007 LSU1_0030 florence raw: [('donkey', [1333, 2191, 2529, 4368]), ('bird', [2368, 3206, 2754, 3466]), ('arch', [1592, 916, 2292, 1424]), ('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:28:50+00:00 EXP-007 LSU1_0030 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:28:50+00:00 EXP-007 [1/2] overlay + run_log row written for LSU1_0030
+2026-12-08T18:29:19+00:00 EXP-007 {'image_id': 'LSU1_0096', 'level': 'illumination', 'seconds': 28.85, 'peak_rss_mb': 2827, 'yoloe_s': 2.286, 'florence_s': 20.283, 'sam_s': 6.28, 'detections': 13, 'yoloe_raw': 9, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 6, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 9, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:29:19+00:00 EXP-007 LSU1_0096 florence raw: [('donkey', [2036, 732, 2963, 2184]), ('horse', [2036, 732, 2958, 2184]), ('bird', [1792, 3637, 2890, 4303]), ('plant', [412, 2925, 703, 3386]), ('arch', [758, 829, 1942, 1968]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:29:19+00:00 EXP-007 LSU1_0096 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [2036, 732, 2958, 2184]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:29:21+00:00 EXP-007 [2/2] overlay + run_log row written for LSU1_0096
+2026-12-08T18:29:21+00:00 EXP-007 done: 22 detections in 2 images; florence totals {'florence_raw': 10, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 3}
+2026-12-08T18:29:37+00:00 EXP-007 start: python experiments/EXP-007/run.py --config experiments/EXP-007/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke2 out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke2
+2026-12-08T18:29:37+00:00 model check: yoloe-26s-seg.pt listed in configs/models.yaml families.yoloe.allowed
+2026-12-08T18:29:37+00:00 model check: microsoft/Florence-2-base listed in configs/models.yaml families.vlm.allowed
+2026-12-08T18:29:37+00:00 model check: mobile_sam.pt listed in configs/models.yaml families.sam.allowed
+2026-12-08T18:29:37+00:00 EXP-007 images (2): [('LSU1_0030', 'illumination'), ('LSU1_0096', 'illumination')]
+2026-12-08T18:29:37+00:00 EXP-007 yoloe prompts: [('human figure', 'human figure'), ('person', 'human figure')]; florence caption: 'donkey. horse. bird. animal. tree. plant. flower. building. column. arch. architecture.'
+2026-12-08T18:29:52+00:00 EXP-007 models ready: yoloe 3.5s, florence 3.9s, sam 0.9s; rss 742 -> 1830 MB with all three loaded; torch threads 2
+2026-12-08T18:30:21+00:00 EXP-007 {'image_id': 'LSU1_0030', 'level': 'illumination', 'seconds': 28.952, 'peak_rss_mb': 2643, 'yoloe_s': 3.698, 'florence_s': 17.564, 'sam_s': 7.69, 'detections': 9, 'yoloe_raw': 6, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 4, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 1, 'sam_masks': 3, 'sam_empty': 0, 'n_human_figure': 6, 'n_animal': 2, 'n_plant': 0, 'n_architecture': 1}
+2026-12-08T18:30:21+00:00 EXP-007 LSU1_0030 florence raw: [('donkey', [1333, 2191, 2529, 4368]), ('bird', [2368, 3206, 2754, 3466]), ('arch', [1592, 916, 2292, 1424]), ('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:30:21+00:00 EXP-007 LSU1_0030 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:30:22+00:00 EXP-007 [1/2] overlay + run_log row written for LSU1_0030
+2026-12-08T18:30:51+00:00 EXP-007 {'image_id': 'LSU1_0096', 'level': 'illumination', 'seconds': 29.064, 'peak_rss_mb': 2792, 'yoloe_s': 2.335, 'florence_s': 20.904, 'sam_s': 5.826, 'detections': 13, 'yoloe_raw': 9, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 6, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 9, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:30:51+00:00 EXP-007 LSU1_0096 florence raw: [('donkey', [2036, 732, 2963, 2184]), ('horse', [2036, 732, 2958, 2184]), ('bird', [1792, 3637, 2890, 4303]), ('plant', [412, 2925, 703, 3386]), ('arch', [758, 829, 1942, 1968]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:30:51+00:00 EXP-007 LSU1_0096 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [2036, 732, 2958, 2184]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:30:52+00:00 EXP-007 [2/2] overlay + run_log row written for LSU1_0096
+2026-12-08T18:30:52+00:00 EXP-007 done: 22 detections in 2 images; florence totals {'florence_raw': 10, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 3}
+2026-12-08T18:31:06+00:00 EXP-007 start: python experiments/EXP-007/run.py --config experiments/EXP-007/config.yaml --limit 2 --out /tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke3 out=/tmp/claude-0/-content-drive-MyDrive-agentic-project-illuminations-agents/be88c854-921f-43a1-9fb4-f159c613162f/scratchpad/smoke3
+2026-12-08T18:31:06+00:00 model check: yoloe-26s-seg.pt listed in configs/models.yaml families.yoloe.allowed
+2026-12-08T18:31:06+00:00 model check: microsoft/Florence-2-base listed in configs/models.yaml families.vlm.allowed
+2026-12-08T18:31:06+00:00 model check: mobile_sam.pt listed in configs/models.yaml families.sam.allowed
+2026-12-08T18:31:06+00:00 EXP-007 images (2): [('LSU1_0030', 'illumination'), ('LSU1_0096', 'illumination')]
+2026-12-08T18:31:06+00:00 EXP-007 yoloe prompts: [('human figure', 'human figure'), ('person', 'human figure')]; florence caption: 'donkey. horse. bird. animal. tree. plant. flower. building. column. arch. architecture.'
+2026-12-08T18:31:16+00:00 EXP-007 models ready: yoloe 1.5s, florence 2.9s, sam 0.6s; rss 742 -> 1829 MB with all three loaded; torch threads 1
+2026-12-08T18:31:47+00:00 EXP-007 {'image_id': 'LSU1_0030', 'level': 'illumination', 'seconds': 30.945, 'peak_rss_mb': 2594, 'yoloe_s': 4.721, 'florence_s': 18.273, 'sam_s': 7.95, 'detections': 9, 'yoloe_raw': 6, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 4, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 1, 'sam_masks': 3, 'sam_empty': 0, 'n_human_figure': 6, 'n_animal': 2, 'n_plant': 0, 'n_architecture': 1}
+2026-12-08T18:31:47+00:00 EXP-007 LSU1_0030 florence raw: [('donkey', [1333, 2191, 2529, 4368]), ('bird', [2368, 3206, 2754, 3466]), ('arch', [1592, 916, 2292, 1424]), ('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:31:47+00:00 EXP-007 LSU1_0030 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:31:47+00:00 EXP-007 [1/2] overlay + run_log row written for LSU1_0030
+2026-12-08T18:32:15+00:00 EXP-007 {'image_id': 'LSU1_0096', 'level': 'illumination', 'seconds': 27.511, 'peak_rss_mb': 2741, 'yoloe_s': 3.312, 'florence_s': 17.359, 'sam_s': 6.84, 'detections': 13, 'yoloe_raw': 9, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 6, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 9, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:32:15+00:00 EXP-007 LSU1_0096 florence raw: [('donkey', [2036, 732, 2963, 2184]), ('horse', [2036, 732, 2958, 2184]), ('bird', [1792, 3637, 2890, 4303]), ('plant', [412, 2925, 703, 3386]), ('arch', [758, 829, 1942, 1968]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:32:15+00:00 EXP-007 LSU1_0096 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [2036, 732, 2958, 2184]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:32:15+00:00 EXP-007 [2/2] overlay + run_log row written for LSU1_0096
+2026-12-08T18:32:15+00:00 EXP-007 done: 22 detections in 2 images; florence totals {'florence_raw': 10, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 3}
+2026-12-08T18:32:20+00:00 EXP-007 start: python experiments/EXP-007/run.py --config experiments/EXP-007/config.yaml out=/content/drive/MyDrive/agentic_project/illuminations-agents/results/EXP-007
+2026-12-08T18:32:20+00:00 model check: yoloe-26s-seg.pt listed in configs/models.yaml families.yoloe.allowed
+2026-12-08T18:32:20+00:00 model check: microsoft/Florence-2-base listed in configs/models.yaml families.vlm.allowed
+2026-12-08T18:32:20+00:00 model check: mobile_sam.pt listed in configs/models.yaml families.sam.allowed
+2026-12-08T18:32:20+00:00 EXP-007 images (11): [('LSU1_0030', 'illumination'), ('LSU1_0096', 'illumination'), ('LSU1_0110', 'illumination'), ('LSU1_0130', 'illumination'), ('LSU1_0160', 'illumination'), ('LSU1_0010', 'page'), ('LSU1_0035', 'page'), ('LSU1_0197', 'page'), ('LSU17_0004', 'page'), ('LSU29_0007', 'page'), ('LSU36_0009', 'page')]
+2026-12-08T18:32:20+00:00 EXP-007 yoloe prompts: [('human figure', 'human figure'), ('person', 'human figure')]; florence caption: 'donkey. horse. bird. animal. tree. plant. flower. building. column. arch. architecture.'
+2026-12-08T18:32:31+00:00 EXP-007 models ready: yoloe 1.7s, florence 2.9s, sam 0.7s; rss 742 -> 1830 MB with all three loaded; torch threads 1
+2026-12-08T18:33:00+00:00 EXP-007 {'image_id': 'LSU1_0030', 'level': 'illumination', 'seconds': 28.707, 'peak_rss_mb': 2622, 'yoloe_s': 4.549, 'florence_s': 16.37, 'sam_s': 7.789, 'detections': 9, 'yoloe_raw': 6, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 4, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 1, 'sam_masks': 3, 'sam_empty': 0, 'n_human_figure': 6, 'n_animal': 2, 'n_plant': 0, 'n_architecture': 1}
+2026-12-08T18:33:00+00:00 EXP-007 LSU1_0030 florence raw: [('donkey', [1333, 2191, 2529, 4368]), ('bird', [2368, 3206, 2754, 3466]), ('arch', [1592, 916, 2292, 1424]), ('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:33:00+00:00 EXP-007 LSU1_0030 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('arch', [1592, 911, 2292, 1424])]
+2026-12-08T18:33:00+00:00 EXP-007 [1/11] overlay + run_log row written for LSU1_0030
+2026-12-08T18:33:30+00:00 EXP-007 {'image_id': 'LSU1_0096', 'level': 'illumination', 'seconds': 29.514, 'peak_rss_mb': 2818, 'yoloe_s': 5.01, 'florence_s': 18.963, 'sam_s': 5.54, 'detections': 13, 'yoloe_raw': 9, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 6, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 9, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:33:30+00:00 EXP-007 LSU1_0096 florence raw: [('donkey', [2036, 732, 2963, 2184]), ('horse', [2036, 732, 2958, 2184]), ('bird', [1792, 3637, 2890, 4303]), ('plant', [412, 2925, 703, 3386]), ('arch', [758, 829, 1942, 1968]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:33:30+00:00 EXP-007 LSU1_0096 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [2036, 732, 2958, 2184]), ('arch', [758, 823, 1942, 1968])]
+2026-12-08T18:33:30+00:00 EXP-007 [2/11] overlay + run_log row written for LSU1_0096
+2026-12-08T18:34:01+00:00 EXP-007 {'image_id': 'LSU1_0110', 'level': 'illumination', 'seconds': 31.046, 'peak_rss_mb': 3002, 'yoloe_s': 2.912, 'florence_s': 21.973, 'sam_s': 6.161, 'detections': 8, 'yoloe_raw': 3, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 7, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 5, 'sam_empty': 0, 'n_human_figure': 3, 'n_animal': 3, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:34:01+00:00 EXP-007 LSU1_0110 florence raw: [('donkey', [2472, 3836, 3701, 4435]), ('bird', [410, 283, 936, 774]), ('bird', [3608, 368, 4088, 871]), ('tree', [1147, 905, 1828, 1808]), ('plant', [1147, 905, 1833, 1808]), ('flower', [1147, 905, 1837, 1808]), ('arch', [1563, 1345, 2918, 3830])]
+2026-12-08T18:34:01+00:00 EXP-007 LSU1_0110 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('plant', [1147, 905, 1833, 1808]), ('flower', [1147, 905, 1837, 1808])]
+2026-12-08T18:34:02+00:00 EXP-007 [3/11] overlay + run_log row written for LSU1_0110
+2026-12-08T18:34:33+00:00 EXP-007 {'image_id': 'LSU1_0130', 'level': 'illumination', 'seconds': 31.027, 'peak_rss_mb': 2953, 'yoloe_s': 4.598, 'florence_s': 18.639, 'sam_s': 7.789, 'detections': 12, 'yoloe_raw': 8, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 7, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 3, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 8, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:34:33+00:00 EXP-007 LSU1_0130 florence raw: [('donkey', [729, 2929, 2464, 4138]), ('horse', [729, 2929, 2468, 4138]), ('bird', [1040, 3477, 2070, 4150]), ('animal', [1040, 3477, 2074, 4150]), ('plant', [1364, 1018, 1713, 1714]), ('arch', [828, 334, 1534, 1320]), ('arch', [828, 339, 1534, 1320])]
+2026-12-08T18:34:33+00:00 EXP-007 LSU1_0130 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [729, 2929, 2468, 4138]), ('animal', [1040, 3477, 2074, 4150]), ('arch', [828, 339, 1534, 1320])]
+2026-12-08T18:34:33+00:00 EXP-007 [4/11] overlay + run_log row written for LSU1_0130
+2026-12-08T18:35:03+00:00 EXP-007 {'image_id': 'LSU1_0160', 'level': 'illumination', 'seconds': 30.086, 'peak_rss_mb': 2940, 'yoloe_s': 4.567, 'florence_s': 17.103, 'sam_s': 8.416, 'detections': 12, 'yoloe_raw': 8, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 7, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 3, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 8, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:35:03+00:00 EXP-007 LSU1_0160 florence raw: [('donkey', [778, 1303, 1753, 3596]), ('bird', [2135, 2678, 2516, 2906]), ('tree', [1702, 2798, 2016, 3328]), ('plant', [1702, 2798, 2020, 3328]), ('flower', [1702, 2798, 2012, 3328]), ('column', [1550, 733, 2122, 1891]), ('arch', [1550, 733, 2118, 1891])]
+2026-12-08T18:35:03+00:00 EXP-007 LSU1_0160 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('plant', [1702, 2798, 2020, 3328]), ('flower', [1702, 2798, 2012, 3328]), ('arch', [1550, 733, 2118, 1891])]
+2026-12-08T18:35:04+00:00 EXP-007 [5/11] overlay + run_log row written for LSU1_0160
+2026-12-08T18:35:33+00:00 EXP-007 {'image_id': 'LSU1_0010', 'level': 'page', 'seconds': 29.628, 'peak_rss_mb': 2982, 'yoloe_s': 2.847, 'florence_s': 20.099, 'sam_s': 6.681, 'detections': 5, 'yoloe_raw': 0, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 9, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 4, 'sam_masks': 5, 'sam_empty': 0, 'n_human_figure': 0, 'n_animal': 1, 'n_plant': 3, 'n_architecture': 1}
+2026-12-08T18:35:33+00:00 EXP-007 LSU1_0010 florence raw: [('donkey', [377, 2595, 981, 3113]), ('horse', [377, 2595, 985, 3113]), ('bird', [377, 2595, 990, 3113]), ('tree', [377, 2832, 1156, 4491]), ('plant', [377, 2832, 1160, 4491]), ('plant', [3620, 3197, 4088, 4485]), ('flower', [377, 2832, 1151, 4491]), ('flower', [377, 2837, 1151, 3602]), ('arch', [1194, 801, 3620, 2342])]
+2026-12-08T18:35:33+00:00 EXP-007 LSU1_0010 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [377, 2595, 985, 3113]), ('bird', [377, 2595, 990, 3113]), ('plant', [377, 2832, 1160, 4491]), ('flower', [377, 2832, 1151, 4491])]
+2026-12-08T18:35:34+00:00 EXP-007 [6/11] overlay + run_log row written for LSU1_0010
+2026-12-08T18:36:10+00:00 EXP-007 {'image_id': 'LSU1_0035', 'level': 'page', 'seconds': 36.867, 'peak_rss_mb': 2722, 'yoloe_s': 3.004, 'florence_s': 29.982, 'sam_s': 3.881, 'detections': 8, 'yoloe_raw': 7, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 1, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 0, 'sam_masks': 1, 'sam_empty': 0, 'n_human_figure': 7, 'n_animal': 0, 'n_plant': 1, 'n_architecture': 0}
+2026-12-08T18:36:10+00:00 EXP-007 LSU1_0035 florence raw: [('flower', [3413, 1675, 3908, 1999])]
+2026-12-08T18:36:10+00:00 EXP-007 LSU1_0035 unmapped: []; dropped large (> 0.5): []; removed by label NMS: []
+2026-12-08T18:36:11+00:00 EXP-007 [7/11] overlay + run_log row written for LSU1_0035
+2026-12-08T18:36:44+00:00 EXP-007 {'image_id': 'LSU1_0197', 'level': 'page', 'seconds': 33.498, 'peak_rss_mb': 2864, 'yoloe_s': 4.388, 'florence_s': 20.335, 'sam_s': 8.776, 'detections': 7, 'yoloe_raw': 3, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 8, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 4, 'sam_masks': 4, 'sam_empty': 0, 'n_human_figure': 3, 'n_animal': 2, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:36:44+00:00 EXP-007 LSU1_0197 florence raw: [('donkey', [569, 2982, 1317, 4731]), ('horse', [569, 2982, 1313, 4731]), ('horse', [2310, 3193, 3475, 4132]), ('bird', [2310, 3193, 3480, 4132]), ('plant', [3433, 356, 4051, 2145]), ('flower', [3433, 356, 4046, 2145]), ('column', [1200, 3073, 1776, 4628]), ('arch', [1200, 3073, 1781, 4628])]
+2026-12-08T18:36:44+00:00 EXP-007 LSU1_0197 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [569, 2982, 1313, 4731]), ('bird', [2310, 3193, 3480, 4132]), ('flower', [3433, 356, 4046, 2145]), ('arch', [1200, 3073, 1781, 4628])]
+2026-12-08T18:36:45+00:00 EXP-007 [8/11] overlay + run_log row written for LSU1_0197
+2026-12-08T18:37:10+00:00 EXP-007 {'image_id': 'LSU17_0004', 'level': 'page', 'seconds': 25.251, 'peak_rss_mb': 2706, 'yoloe_s': 4.497, 'florence_s': 15.323, 'sam_s': 5.431, 'detections': 1, 'yoloe_raw': 0, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 3, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 1, 'sam_empty': 0, 'n_human_figure': 0, 'n_animal': 1, 'n_plant': 0, 'n_architecture': 0}
+2026-12-08T18:37:10+00:00 EXP-007 LSU17_0004 florence raw: [('donkey', [190, 371, 841, 2104]), ('horse', [190, 371, 845, 2104]), ('bird', [190, 371, 848, 2104])]
+2026-12-08T18:37:10+00:00 EXP-007 LSU17_0004 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [190, 371, 845, 2104]), ('bird', [190, 371, 848, 2104])]
+2026-12-08T18:37:10+00:00 EXP-007 [9/11] overlay + run_log row written for LSU17_0004
+2026-12-08T18:37:35+00:00 EXP-007 {'image_id': 'LSU29_0007', 'level': 'page', 'seconds': 24.964, 'peak_rss_mb': 2556, 'yoloe_s': 3.813, 'florence_s': 15.166, 'sam_s': 5.986, 'detections': 1, 'yoloe_raw': 0, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 3, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 2, 'sam_masks': 1, 'sam_empty': 0, 'n_human_figure': 0, 'n_animal': 1, 'n_plant': 0, 'n_architecture': 0}
+2026-12-08T18:37:35+00:00 EXP-007 LSU29_0007 florence raw: [('donkey', [336, 2056, 769, 2630]), ('horse', [336, 2056, 772, 2630]), ('bird', [336, 2056, 767, 2630])]
+2026-12-08T18:37:35+00:00 EXP-007 LSU29_0007 unmapped: []; dropped large (> 0.5): []; removed by label NMS: [('horse', [336, 2056, 772, 2630]), ('bird', [336, 2056, 767, 2630])]
+2026-12-08T18:37:36+00:00 EXP-007 [10/11] overlay + run_log row written for LSU29_0007
+2026-12-08T18:37:58+00:00 EXP-007 {'image_id': 'LSU36_0009', 'level': 'page', 'seconds': 22.266, 'peak_rss_mb': 2497, 'yoloe_s': 3.64, 'florence_s': 12.947, 'sam_s': 5.678, 'detections': 2, 'yoloe_raw': 0, 'yoloe_removed_by_label_nms': 0, 'florence_raw': 2, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 0, 'sam_masks': 2, 'sam_empty': 0, 'n_human_figure': 0, 'n_animal': 0, 'n_plant': 1, 'n_architecture': 1}
+2026-12-08T18:37:58+00:00 EXP-007 LSU36_0009 florence raw: [('flower', [567, 244, 1490, 957]), ('arch', [1, 1, 1789, 42])]
+2026-12-08T18:37:58+00:00 EXP-007 LSU36_0009 unmapped: []; dropped large (> 0.5): []; removed by label NMS: []
+2026-12-08T18:37:58+00:00 EXP-007 [11/11] overlay + run_log row written for LSU36_0009
+2026-12-08T18:37:58+00:00 EXP-007 done: 78 detections in 11 images; florence totals {'florence_raw': 57, 'florence_unmapped': 0, 'florence_dropped_large': 0, 'florence_removed_by_label_nms': 23}

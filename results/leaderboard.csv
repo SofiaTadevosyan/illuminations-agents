@@ -1,0 +1,9 @@
+exp_id,split,models,mask_AP50,mask_AP50_95,precision,recall,F1,pixel_IoU,s_per_img,peak_mb,accepted
+EXP-001,dev,yoloe-26s-seg.pt,,,,,,,1.622,1293,not measurable
+EXP-002,dev,yoloe-26s-seg.pt,,,,,,,1.921,1275,not measurable
+EXP-003,dev,yoloe-26s-seg.pt,,,,,,,1.63,1288,not measurable
+EXP-004,dev,yoloe-26s-seg.pt,,,,,,,1.821,1280,not measurable
+EXP-005,dev,yoloe-26s-seg.pt,,,,,,,3.654,1303,not measurable
+EXP-006,dev,yoloe-26s-seg.pt,,,,,,,4.464,1280,not measurable
+FINAL-eval,eval,yoloe-26s-seg.pt,,,,,,,3.554,1275,not measurable
+EXP-007,dev,microsoft/Florence-2-base+mobile_sam.pt+yoloe-26s-seg.pt,,,,,,,29.35,3002,not measurable

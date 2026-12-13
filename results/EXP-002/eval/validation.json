@@ -1,0 +1,31 @@
+{
+  "experiment": "EXP-002",
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "annotation 2: mask split into 2 polygons",
+    "annotation 3: mask split into 3 polygons",
+    "annotation 4: mask split into 2 polygons",
+    "annotation 5: mask split into 4 polygons",
+    "annotation 6: mask split into 2 polygons",
+    "annotation 7: mask split into 2 polygons",
+    "annotation 8: mask split into 3 polygons",
+    "annotation 9: mask split into 6 polygons",
+    "annotation 10: mask split into 3 polygons",
+    "annotation 11: mask split into 4 polygons",
+    "annotation 12: mask split into 7 polygons",
+    "annotation 13: mask split into 3 polygons",
+    "annotation 14: mask split into 7 polygons",
+    "no ground truth in data/annotations/: accuracy cannot be scored"
+  ],
+  "ground_truth_files": [],
+  "images": 5,
+  "predictions": 15,
+  "counts_predictions": {
+    "human figure": 15,
+    "animal": 0,
+    "plant": 0,
+    "architecture": 0
+  },
+  "counts_references": null
+}

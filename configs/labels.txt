@@ -1,0 +1,7 @@
+# Segmentation vocabulary — one class per line. Lines starting with # are ignored.
+# Editable: detector and evaluator read this file at run time (class order = category id).
+# Optional synonyms after "|" can be used as extra text prompts for open-vocabulary models.
+human figure
+animal
+plant
+architecture

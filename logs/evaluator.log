@@ -1,0 +1,30 @@
+2026-12-04T12:41:12+00:00 validate EXP-001: valid=True errors=0 warnings=4 gt_files=0
+2026-12-04T12:41:12+00:00 validate EXP-002: valid=True errors=0 warnings=14 gt_files=0
+2026-12-04T12:41:12+00:00 evaluate EXP-001: no ground truth, accuracy null; detections=4 max_s=2.487 peak_mb=1293
+2026-12-04T12:41:12+00:00 evaluate EXP-002: no ground truth, accuracy null; detections=15 max_s=2.426 peak_mb=1275
+2026-12-04T12:42:21+00:00 EXP-001: originals and overlays viewed; errors.md and recommendation.md written (visual observations, no ground truth)
+2026-12-04T12:42:21+00:00 EXP-002: originals and overlays viewed; errors.md and recommendation.md written (visual observations, no ground truth)
+2026-12-04T12:45:28+00:00 validate EXP-003: valid=True errors=0 warnings=10 gt_files=0
+2026-12-04T12:45:28+00:00 validate EXP-004: valid=True errors=0 warnings=25 gt_files=0
+2026-12-04T12:45:28+00:00 evaluate EXP-003: no ground truth, accuracy null; detections=13 max_s=1.871 peak_mb=1288
+2026-12-04T12:45:29+00:00 evaluate EXP-004: no ground truth, accuracy null; detections=37 max_s=2.147 peak_mb=1280
+2026-12-04T12:47:18+00:00 EXP-003: originals and overlays viewed, compared with its baseline; errors.md, recommendation.md and viz/ written (visual judgement, no ground truth)
+2026-12-04T12:47:18+00:00 EXP-004: originals and overlays viewed, compared with its baseline; errors.md, recommendation.md and viz/ written (visual judgement, no ground truth)
+2026-12-08T17:53:11+00:00 validate EXP-005: valid=True errors=0 warnings=6 gt_files=0
+2026-12-08T17:53:11+00:00 validate EXP-006: valid=True errors=0 warnings=27 gt_files=0
+2026-12-08T17:53:12+00:00 evaluate EXP-005: no ground truth, accuracy null; detections=11 max_s=5.611 peak_mb=1303
+2026-12-08T17:53:12+00:00 evaluate EXP-006: no ground truth, accuracy null; detections=43 max_s=5.336 peak_mb=1280
+2026-12-08T17:53:41+00:00 error_analysis EXP-005 vs EXP-003: new=4 baseline_not_matched=6; viz written
+2026-12-08T17:53:46+00:00 error_analysis EXP-005 vs EXP-001: new=7 baseline_not_matched=0; viz written
+2026-12-08T17:53:54+00:00 error_analysis EXP-006 vs EXP-004: new=6 baseline_not_matched=0; viz written
+2026-12-08T17:55:35+00:00 EXP-005: overlays and viz viewed, compared with EXP-001/EXP-003; criterion met (7/8 kings, fisherman relabelled, nothing on text); errors.md, recommendation.md, viz/ written (visual judgement, no ground truth)
+2026-12-08T17:55:35+00:00 EXP-006: overlays and viz viewed, compared with EXP-004; criterion not met (2 correct vs 4 wrong/merged new, donkey missed, 34/34 figures kept); errors.md, recommendation.md, viz/ written (visual judgement, no ground truth)
+2026-12-08T17:59:41+00:00 validate FINAL-eval: valid=True errors=0 warnings=15 gt_files=0
+2026-12-08T17:59:41+00:00 evaluate FINAL-eval (eval): no ground truth, accuracy null; detections=23 max_s=4.317 peak_mb=1275
+2026-12-08T17:59:47+00:00 error_analysis FINAL-eval vs none: new=23 baseline_not_matched=0; viz written
+2026-12-08T18:39:21+00:00 validate EXP-007: valid=True errors=0 warnings=43 gt_files=0
+2026-12-08T18:39:22+00:00 evaluate EXP-007 (dev): no ground truth, accuracy null; detections=78 max_s=36.867 peak_mb=3002
+2026-12-08T18:39:37+00:00 error_analysis EXP-007 vs EXP-004: new=38 baseline_not_matched=1; viz written
+2026-12-08T18:39:48+00:00 error_analysis EXP-007 vs EXP-005: new=66 baseline_not_matched=1; viz written
+2026-12-08T18:41:22+00:00 EXP-007 metrics.json extended with time_analysis, plan_criteria, visual_judgement
+2026-12-13T08:11:31+00:00 validate EXP-005: valid=True errors=0 warnings=6 gt_files=0

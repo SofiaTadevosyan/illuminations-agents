@@ -1,0 +1,6 @@
+image_id,level,seconds,peak_rss_mb,detections,removed_by_label_nms,removed_by_label_min_score
+LSU170-766_0006,illumination,3.149,1160,3,0,0
+LSU170-766_0007,page,4.003,1271,4,0,0
+LSU170-766_0016,illumination,4.317,1273,5,0,0
+LSU170-766_0020,illumination,3.463,1250,7,0,0
+LSU170-766_0021,page,2.836,1275,4,0,0

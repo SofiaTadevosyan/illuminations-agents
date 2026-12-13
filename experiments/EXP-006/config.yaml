@@ -1,0 +1,24 @@
+experiment: EXP-006
+data: {split: dev, level: illumination, expected_images: 5}
+model:
+  family: yoloe
+  weights: yoloe-26s-seg.pt        # listed in configs/models.yaml families.yoloe.allowed
+  weights_cache: /content/weights  # local disk, not Drive
+prompts:  # label: text prompts (unchanged from EXP-004)
+  human figure: [human figure, person]
+  animal: [animal, horse, bird]
+  plant: [plant, tree, flower]
+  architecture: [architecture, building, column]
+predict:
+  conf: 0.05
+  iou: 0.5
+  imgsz: 1024
+  device: cpu
+  retina_masks: false  # masks at inference size (1024), polygons scaled to original pixels
+postprocessing:
+  label_nms_iou: 0.5      # NMS per label after mapping prompts to labels (unchanged)
+  label_min_score:        # applied after per-label NMS; labels not listed are kept down to predict.conf (0.05)
+    human figure: 0.15
+overlays: live (written to results/EXP-006/overlays/<image_id>.jpg right after each image; run_log.csv row flushed at the same time; viewing only)
+changed_vs_previous: "vs EXP-004: predict conf 0.15 -> 0.05, then drop human figure detections with score < 0.15 (animal/plant/architecture kept down to 0.05); prompts and per-label NMS unchanged"
+feedback_source: results/EXP-004/eval/recommendation.md

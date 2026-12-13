@@ -1,0 +1,23 @@
+experiment: EXP-005
+data: {split: dev, level: page, expected_images: 6}
+model:
+  family: yoloe
+  weights: yoloe-26s-seg.pt        # listed in configs/models.yaml families.yoloe.allowed
+  weights_cache: /content/weights  # local disk, not Drive
+prompts:  # label: text prompts (same as EXP-004); run.py stops if a label is not in configs/labels.txt
+  human figure: [human figure, person]
+  animal: [animal, horse, bird]
+  plant: [plant, tree, flower]
+  architecture: [architecture, building, column]
+predict:
+  conf: 0.15
+  iou: 0.5
+  imgsz: 1024
+  device: cpu
+  retina_masks: false  # masks at inference size (1024), polygons scaled to original pixels
+postprocessing:
+  label_nms_iou: 0.5      # NMS per label after mapping prompts to labels
+  label_min_score: {}     # none: every label kept down to predict.conf
+overlays: live (written to results/EXP-005/overlays/<image_id>.jpg right after each image; run_log.csv row flushed at the same time; viewing only)
+changed_vs_previous: "vs EXP-001 (page level): EXP-004 synonym prompts mapped to the four labels, then per-label NMS 0.5; conf stays 0.15 (EXP-003's 0.05 not carried over); nothing else"
+feedback_source: results/EXP-003/eval/recommendation.md

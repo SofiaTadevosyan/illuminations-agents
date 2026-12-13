@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run:*)",
+      "Bash(uv add:*)",
+      "Bash(uv sync:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(head:*)",
+      "Bash(wc:*)",
+      "WebFetch"
+    ],
+    "deny": [
+      "Edit(/data/annotations/**)",
+      "Edit(data/annotations/**)",
+      "Bash(rm -rf:*)",
+      "Bash(pip install:*)",
+      "Bash(sudo:*)"
+    ]
+  }
+}

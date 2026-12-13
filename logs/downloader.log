@@ -1,0 +1,154 @@
+2026-12-04T12:21:07+00:00 start: data/images empty, no metadata.csv/splits.json; fetched index page and index.tsv (HTTP 200)
+2026-12-04T12:21:08+00:00 index: 63 UCLA rows
+2026-12-04T12:21:09+00:00 manifest ok LSU1 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0009gx6g/manifest
+2026-12-04T12:21:17+00:00 fixed KeyError 'images': LSU1 canvases 440,441 have no image in manifest, now skipped
+2026-12-04T12:21:17+00:00 index: 63 UCLA rows
+2026-12-04T12:21:18+00:00 manifest ok LSU2 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0025djx7/manifest
+2026-12-04T12:21:18+00:00 manifest ok LSU16 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxc5w/manifest
+2026-12-04T12:21:19+00:00 manifest ok LSU18 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxc6d/manifest
+2026-12-04T12:21:20+00:00 manifest ok LSU34 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvrr/manifest
+2026-12-04T12:21:20+00:00 manifest ok LSU35 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvs8/manifest
+2026-12-04T12:21:21+00:00 manifest ok LSU39 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvv9/manifest
+2026-12-04T12:21:21+00:00 manifest ok LSU41 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2k0/manifest
+2026-12-04T12:21:22+00:00 manifest ok LSU43 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2n1/manifest
+2026-12-04T12:21:22+00:00 manifest ok LSU46 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2wn/manifest
+2026-12-04T12:21:23+00:00 manifest ok LSU62 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w337/manifest
+2026-12-04T12:21:23+00:00 manifest ok LSU63 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w34r/manifest
+2026-12-04T12:22:06+00:00 thumbnails LSU1:1-40: 40 viewed, 0 failed
+2026-12-04T12:22:28+00:00 thumbnails LSU2:1-40: 40 viewed, 0 failed
+2026-12-04T12:22:39+00:00 thumbnails LSU35:1-20: 20 viewed, 0 failed
+2026-12-04T12:22:50+00:00 thumbnails LSU39:1-20: 20 viewed, 0 failed
+2026-12-04T12:23:01+00:00 thumbnails LSU43:1-20: 20 viewed, 0 failed
+2026-12-04T12:23:12+00:00 thumbnails LSU46:1-20: 20 viewed, 0 failed
+2026-12-04T12:23:24+00:00 thumbnails LSU16:1-20: 20 viewed, 0 failed
+2026-12-04T12:23:35+00:00 thumbnails LSU18:1-20: 20 viewed, 0 failed
+2026-12-04T12:23:46+00:00 thumbnails LSU34:1-20: 20 viewed, 0 failed
+2026-12-04T12:23:57+00:00 thumbnails LSU41:1-20: 20 viewed, 0 failed
+2026-12-04T12:24:08+00:00 thumbnails LSU62:1-20: 20 viewed, 0 failed
+2026-12-04T12:24:20+00:00 thumbnails LSU63:1-20: 20 viewed, 0 failed
+2026-12-04T12:24:36+00:00 index: 63 UCLA rows
+2026-12-04T12:24:37+00:00 manifest ok LSU5 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0025dkqm/manifest
+2026-12-04T12:24:37+00:00 HTTP 404 (attempt 1) https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0025nrv7/manifest
+2026-12-04T12:24:37+00:00 manifest FAILED LSU6 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0025nrv7/manifest status=404
+2026-12-04T12:24:37+00:00 manifest ok LSU7 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0025q165/manifest
+2026-12-04T12:24:38+00:00 manifest ok LSU8 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz001d8jd6/manifest
+2026-12-04T12:24:39+00:00 manifest ok LSU9 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv3x/manifest
+2026-12-04T12:24:39+00:00 manifest ok LSU10 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv4f/manifest
+2026-12-04T12:24:40+00:00 manifest ok LSU12 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv5z/manifest
+2026-12-04T12:24:40+00:00 manifest ok LSU14 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv6g/manifest
+2026-12-04T12:24:41+00:00 manifest ok LSU17 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv70/manifest
+2026-12-04T12:24:41+00:00 manifest ok LSU19 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv8h/manifest
+2026-12-04T12:24:42+00:00 manifest ok LSU20 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hv91/manifest
+2026-12-04T12:24:42+00:00 manifest ok LSU21 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvbj/manifest
+2026-12-04T12:24:43+00:00 manifest ok LSU22 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvc2/manifest
+2026-12-04T12:24:44+00:00 manifest ok LSU23 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvdk/manifest
+2026-12-04T12:24:44+00:00 manifest ok LSU24 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvf3/manifest
+2026-12-04T12:24:45+00:00 manifest ok LSU25 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvgm/manifest
+2026-12-04T12:24:45+00:00 manifest ok LSU26 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvh4/manifest
+2026-12-04T12:24:46+00:00 manifest ok LSU27 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvjn/manifest
+2026-12-04T12:24:46+00:00 manifest ok LSU28 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvk5/manifest
+2026-12-04T12:24:47+00:00 manifest ok LSU29 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz001dxwjm/manifest
+2026-12-04T12:24:47+00:00 manifest ok LSU30 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvmp/manifest
+2026-12-04T12:24:48+00:00 manifest ok LSU31 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvn6/manifest
+2026-12-04T12:24:48+00:00 manifest ok LSU32 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvpq/manifest
+2026-12-04T12:24:49+00:00 manifest ok LSU36 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026hvts/manifest
+2026-12-04T12:24:50+00:00 manifest ok LSU42 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2mh/manifest
+2026-12-04T12:24:50+00:00 manifest ok LSU45 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2pj/manifest
+2026-12-04T12:24:51+00:00 manifest ok LSU48 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2tm/manifest
+2026-12-04T12:24:51+00:00 manifest ok LSU50 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxc7x/manifest
+2026-12-04T12:24:52+00:00 manifest ok LSU52 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2zp/manifest
+2026-12-04T12:24:52+00:00 manifest ok LSU53 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w30p/manifest
+2026-12-04T12:24:53+00:00 manifest ok LSU56 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w316/manifest
+2026-12-04T12:24:53+00:00 manifest ok LSU58 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002bcc8m/manifest
+2026-12-04T12:24:54+00:00 manifest ok LSU61 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w32q/manifest
+2026-12-04T12:24:54+00:00 manifest ok LSU64 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w358/manifest
+2026-12-04T12:24:55+00:00 manifest ok LSU68 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxcbg/manifest
+2026-12-04T12:24:55+00:00 manifest ok LSU69 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w36s/manifest
+2026-12-04T12:24:56+00:00 manifest ok LSU72 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w379/manifest
+2026-12-04T12:24:57+00:00 manifest ok LSU74 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w38t/manifest
+2026-12-04T12:24:57+00:00 manifest ok LSU75 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz001dzvdh/manifest
+2026-12-04T12:24:58+00:00 manifest ok LSU76 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz001gqf7t/manifest
+2026-12-04T12:24:58+00:00 manifest ok LSU77 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w39b/manifest
+2026-12-04T12:24:59+00:00 manifest ok LSU80 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w3bv/manifest
+2026-12-04T12:25:00+00:00 manifest ok LSU81 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w3cc/manifest
+2026-12-04T12:25:00+00:00 manifest ok LSU82 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w3dw/manifest
+2026-12-04T12:25:01+00:00 manifest ok LSU83 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxcc0/manifest
+2026-12-04T12:25:01+00:00 manifest ok LSU84 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxcdh/manifest
+2026-12-04T12:25:02+00:00 manifest ok LSU86 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w2s3/manifest
+2026-12-04T12:25:02+00:00 manifest ok LSU87 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w3fd/manifest
+2026-12-04T12:25:03+00:00 manifest ok LSU89 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002gxcf1/manifest
+2026-12-04T12:25:03+00:00 manifest ok LSU91 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz0026w3gx/manifest
+2026-12-04T12:25:10+00:00 thumbnails LSU5:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:15+00:00 thumbnails LSU7:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:21+00:00 thumbnails LSU8:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:26+00:00 thumbnails LSU9:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:32+00:00 thumbnails LSU10:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:37+00:00 thumbnails LSU12:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:43+00:00 thumbnails LSU14:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:48+00:00 thumbnails LSU17:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:54+00:00 thumbnails LSU19:1-10: 10 viewed, 0 failed
+2026-12-04T12:25:59+00:00 thumbnails LSU20:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:05+00:00 thumbnails LSU21:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:10+00:00 thumbnails LSU22:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:16+00:00 thumbnails LSU23:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:21+00:00 thumbnails LSU24:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:27+00:00 thumbnails LSU25:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:32+00:00 thumbnails LSU26:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:38+00:00 thumbnails LSU27:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:43+00:00 thumbnails LSU28:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:49+00:00 thumbnails LSU29:1-10: 10 viewed, 0 failed
+2026-12-04T12:26:54+00:00 thumbnails LSU30:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:00+00:00 thumbnails LSU31:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:05+00:00 thumbnails LSU32:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:11+00:00 thumbnails LSU36:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:16+00:00 thumbnails LSU42:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:22+00:00 thumbnails LSU45:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:27+00:00 thumbnails LSU48:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:33+00:00 thumbnails LSU50:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:38+00:00 thumbnails LSU52:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:44+00:00 thumbnails LSU53:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:49+00:00 thumbnails LSU56:1-10: 10 viewed, 0 failed
+2026-12-04T12:27:52+00:00 FileNotFoundError on index id LSU170/766 (slash in id): manifest file names now use '-'
+2026-12-04T12:27:55+00:00 thumbnails LSU58:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:00+00:00 thumbnails LSU61:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:06+00:00 thumbnails LSU64:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:11+00:00 thumbnails LSU68:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:17+00:00 thumbnails LSU69:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:22+00:00 thumbnails LSU72:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:28+00:00 thumbnails LSU74:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:33+00:00 thumbnails LSU75:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:39+00:00 thumbnails LSU76:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:44+00:00 thumbnails LSU77:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:50+00:00 thumbnails LSU80:1-10: 10 viewed, 0 failed
+2026-12-04T12:28:55+00:00 thumbnails LSU81:1-10: 10 viewed, 0 failed
+2026-12-04T12:29:00+00:00 thumbnails LSU82:1-10: 8 viewed, 0 failed
+2026-12-04T12:29:06+00:00 thumbnails LSU83:1-10: 10 viewed, 0 failed
+2026-12-04T12:29:11+00:00 thumbnails LSU84:1-10: 10 viewed, 0 failed
+2026-12-04T12:29:16+00:00 thumbnails LSU86:1-10: 10 viewed, 0 failed
+2026-12-04T12:29:17+00:00 thumbnails LSU87:1-10: 1 viewed, 0 failed
+2026-12-04T12:29:23+00:00 thumbnails LSU89:1-10: 10 viewed, 0 failed
+2026-12-04T12:29:28+00:00 thumbnails LSU91:1-10: 10 viewed, 0 failed
+2026-12-04T12:31:09+00:00 index: 63 UCLA rows
+2026-12-04T12:31:10+00:00 manifest ok LSU170/766 https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz002hkc49/manifest
+2026-12-04T12:31:10+00:00 index: 63 UCLA rows
+2026-12-04T12:31:29+00:00 thumbnails LSU170-766:1-40: 34 viewed, 0 failed
+2026-12-04T12:33:34+00:00 thumbnails LSU1:41-240: 200 viewed, 0 failed
+2026-12-04T12:34:09+00:00 ok data/images/LSU1/LSU1_0030.jpg 4240x5640 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h218/full/full/0/default.jpg
+2026-12-04T12:34:10+00:00 ok data/images/LSU1/LSU1_0096.jpg 4272x5696 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h4t4/full/full/0/default.jpg
+2026-12-04T12:34:11+00:00 ok data/images/LSU1/LSU1_0110.jpg 4208x5712 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h59v/full/full/0/default.jpg
+2026-12-04T12:34:12+00:00 ok data/images/LSU1/LSU1_0130.jpg 4152x5704 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h60p/full/full/0/default.jpg
+2026-12-04T12:34:13+00:00 ok data/images/LSU1/LSU1_0160.jpg 4240x5704 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h71p/full/full/0/default.jpg
+2026-12-04T12:34:14+00:00 ok data/images/LSU1/LSU1_0010.jpg 4256x5624 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h1dg/full/full/0/default.jpg
+2026-12-04T12:34:15+00:00 ok data/images/LSU1/LSU1_0035.jpg 4264x5688 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h26v/full/full/0/default.jpg
+2026-12-04T12:34:16+00:00 ok data/images/LSU1/LSU1_0197.jpg 4680x5696 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0009h899/full/full/0/default.jpg
+2026-12-04T12:34:17+00:00 ok data/images/LSU17/LSU17_0004.jpg 3848x5664 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0026xg93/full/full/0/default.jpg
+2026-12-04T12:34:18+00:00 ok data/images/LSU36/LSU36_0009.jpg 1792x2528 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz002749fv/full/full/0/default.jpg
+2026-12-04T12:34:19+00:00 ok data/images/LSU29/LSU29_0007.jpg 2658x3928 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001dxwq6/full/full/0/default.jpg
+2026-12-04T12:34:21+00:00 ok data/images/LSU170-766/LSU170-766_0006.jpg 4263x6050 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz002hkcbd/full/full/0/default.jpg
+2026-12-04T12:34:23+00:00 ok data/images/LSU170-766/LSU170-766_0016.jpg 4256x6020 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz002hkcpk/full/full/0/default.jpg
+2026-12-04T12:34:25+00:00 ok data/images/LSU170-766/LSU170-766_0020.jpg 4305x6025 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz002hkctn/full/full/0/default.jpg
+2026-12-04T12:34:26+00:00 ok data/images/LSU170-766/LSU170-766_0007.jpg 4270x6036 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz002hkccx/full/full/0/default.jpg
+2026-12-04T12:34:28+00:00 ok data/images/LSU170-766/LSU170-766_0021.jpg 4288x6007 https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz002hkfn1/full/full/0/default.jpg
+2026-12-04T12:34:28+00:00 download summary {'ok': 16, 'skipped': 0, 'failed': 0}
+2026-12-04T12:35:31+00:00 opened all 16 downloaded images: levels confirmed; notes on LSU1_0010, LSU17_0004 in metadata. A cleanup command (rm -rf of __pycache__) was denied by project permissions; not retried
+2026-12-04T12:35:32+00:00 dataset status: 16 images, problems=['16 images: manifest gives no rights/licence or attribution field']

@@ -1,0 +1,6 @@
+image_id,seconds,peak_rss_mb,detections,removed_by_label_nms
+LSU1_0030,1.738,1120,6,0
+LSU1_0096,1.501,1214,9,0
+LSU1_0110,1.963,1276,6,0
+LSU1_0130,2.147,1280,8,0
+LSU1_0160,1.754,1274,8,0

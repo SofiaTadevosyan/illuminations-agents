@@ -1,0 +1,227 @@
+{
+  "experiment": "EXP-005",
+  "baseline": "EXP-001",
+  "note": "prediction-vs-prediction overlap, not accuracy",
+  "images": [
+    {
+      "image_id": "LSU1_0010",
+      "detections": [
+        {
+          "id": 1,
+          "label": "animal",
+          "prompt": "animal",
+          "score": 0.1554,
+          "bbox": [
+            521.6,
+            1063.1,
+            519.4,
+            1075.1
+          ],
+          "box_share_of_image": 0.0233,
+          "best_base_id": 1,
+          "best_base_label": "animal",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0035",
+      "detections": [
+        {
+          "id": 2,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4945,
+          "bbox": [
+            1696.9,
+            2498.5,
+            539.2,
+            1152.4
+          ],
+          "box_share_of_image": 0.0256,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 3,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4413,
+          "bbox": [
+            1686.5,
+            1510.0,
+            556.1,
+            964.7
+          ],
+          "box_share_of_image": 0.0221,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 4,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4159,
+          "bbox": [
+            1718.5,
+            3771.9,
+            501.6,
+            1032.5
+          ],
+          "box_share_of_image": 0.0214,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 5,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3869,
+          "bbox": [
+            1722.9,
+            106.3,
+            494.0,
+            1194.6
+          ],
+          "box_share_of_image": 0.0243,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 6,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3487,
+          "bbox": [
+            3360.5,
+            2916.0,
+            556.5,
+            1237.4
+          ],
+          "box_share_of_image": 0.0284,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 7,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2042,
+          "bbox": [
+            3432.8,
+            1974.2,
+            450.5,
+            906.3
+          ],
+          "box_share_of_image": 0.0168,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 8,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.1929,
+          "bbox": [
+            3371.7,
+            107.4,
+            579.4,
+            1564.9
+          ],
+          "box_share_of_image": 0.0374,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0197",
+      "detections": [
+        {
+          "id": 9,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.7817,
+          "bbox": [
+            587.0,
+            2933.1,
+            716.1,
+            1775.0
+          ],
+          "box_share_of_image": 0.0477,
+          "best_base_id": 2,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.982,
+          "status": "kept"
+        },
+        {
+          "id": 10,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4195,
+          "bbox": [
+            2290.1,
+            3200.9,
+            1156.1,
+            919.7
+          ],
+          "box_share_of_image": 0.0399,
+          "best_base_id": 3,
+          "best_base_label": "animal",
+          "best_base_iou": 0.899,
+          "status": "kept"
+        },
+        {
+          "id": 11,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3294,
+          "bbox": [
+            1811.7,
+            3154.8,
+            800.7,
+            977.1
+          ],
+          "box_share_of_image": 0.0293,
+          "best_base_id": 4,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU17_0004",
+      "detections": [],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU29_0007",
+      "detections": [],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU36_0009",
+      "detections": [],
+      "baseline_not_matched": []
+    }
+  ]
+}

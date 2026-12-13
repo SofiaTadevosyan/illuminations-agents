@@ -1,0 +1,39 @@
+# Permitted models. Anything not listed here is forbidden.
+# Weights are downloaded automatically by ultralytics / transformers on first use.
+
+constraints:
+  training: false          # no training or fine-tuning
+  preprocessing: false     # no image preprocessing experiments
+  device: cpu              # must run on CPU (cuda allowed if present, never required)
+  max_vlm_params_b: 4      # small VLMs only (billions of parameters)
+
+families:
+  yolo:                    # closed-vocabulary detect/segment (COCO classes)
+    library: ultralytics
+    allowed: [yolo26n-seg.pt, yolo26s-seg.pt, yolo11n-seg.pt, yolo11s-seg.pt]
+  yoloe:                   # open-vocabulary: text or visual prompts
+    library: ultralytics
+    # REQUIRED dependency (text encoder, not a selectable model): YOLOE text prompts are embedded
+    # by MobileCLIP2-B, mobileclip2_b.ts (~254 MB), auto-downloaded by ultralytics on the first
+    # get_text_pe() call into the weights cache. See README §6.
+    allowed: [yoloe-26s-seg.pt, yoloe-26n-seg.pt, yoloe-11s-seg.pt, yoloe-26s-seg-pf.pt]
+  sam:                     # promptable segmentation (boxes / points)
+    library: ultralytics
+    allowed: [mobile_sam.pt, sam2.1_t.pt, sam2.1_s.pt, FastSAM-s.pt]
+  vlm:                     # small vision-language models (labelling, verification, region proposals)
+    library: transformers  # unsloth checkpoints allowed
+    allowed:
+      - HuggingFaceTB/SmolVLM-256M-Instruct
+      - HuggingFaceTB/SmolVLM-500M-Instruct
+      - unsloth/Qwen2.5-VL-3B-Instruct
+      - microsoft/Florence-2-base
+
+# Current defaults — the detector may change these per experiment
+# (record the choice in experiments/EXP-###/config.yaml).
+defaults:
+  detector: yoloe-26s-seg.pt     # tested on CPU
+  segmenter: mobile_sam.pt       # tested on CPU
+  vlm: HuggingFaceTB/SmolVLM-256M-Instruct
+  conf: 0.15
+  iou: 0.5
+  imgsz: 1024

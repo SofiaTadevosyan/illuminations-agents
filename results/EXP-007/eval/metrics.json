@@ -1,0 +1,1325 @@
+{
+  "experiment": "EXP-007",
+  "split": "dev",
+  "images": 11,
+  "ground_truth": null,
+  "statement": "accuracy not measurable: no ground truth",
+  "overall": {
+    "mask_AP50": null,
+    "mask_AP50_95": null,
+    "box_AP50": null,
+    "precision_at_50": null,
+    "recall_at_50": null,
+    "f1_at_50": null,
+    "matched_mask_IoU": null,
+    "pixel_IoU": null
+  },
+  "per_class": {
+    "human figure": {
+      "mask_AP50": null,
+      "mask_AP50_95": null,
+      "box_AP50": null,
+      "precision_at_50": null,
+      "recall_at_50": null,
+      "f1_at_50": null,
+      "matched_mask_IoU": null,
+      "pixel_IoU": null
+    },
+    "animal": {
+      "mask_AP50": null,
+      "mask_AP50_95": null,
+      "box_AP50": null,
+      "precision_at_50": null,
+      "recall_at_50": null,
+      "f1_at_50": null,
+      "matched_mask_IoU": null,
+      "pixel_IoU": null
+    },
+    "plant": {
+      "mask_AP50": null,
+      "mask_AP50_95": null,
+      "box_AP50": null,
+      "precision_at_50": null,
+      "recall_at_50": null,
+      "f1_at_50": null,
+      "matched_mask_IoU": null,
+      "pixel_IoU": null
+    },
+    "architecture": {
+      "mask_AP50": null,
+      "mask_AP50_95": null,
+      "box_AP50": null,
+      "precision_at_50": null,
+      "recall_at_50": null,
+      "f1_at_50": null,
+      "matched_mask_IoU": null,
+      "pixel_IoU": null
+    }
+  },
+  "cost": {
+    "mean_seconds_per_image": 29.35,
+    "max_seconds_per_image": 36.867,
+    "peak_memory_mb": 3002,
+    "scope": "per-image inference; model loading is not in run_log.csv"
+  },
+  "acceptance": {
+    "mask_AP50": {
+      "threshold": 0.4,
+      "value": null,
+      "met": null,
+      "note": "not measurable: no ground truth"
+    },
+    "recall_at_50": {
+      "threshold": 0.5,
+      "value": null,
+      "met": null,
+      "note": "not measurable: no ground truth"
+    },
+    "f1_at_50": {
+      "threshold": 0.45,
+      "value": null,
+      "met": null,
+      "note": "not measurable: no ground truth"
+    },
+    "max_seconds_per_image": {
+      "threshold": 30,
+      "value": 36.867,
+      "met": false
+    },
+    "max_peak_memory_mb": {
+      "threshold": 4000,
+      "value": 3002,
+      "met": true
+    }
+  },
+  "accepted": null,
+  "annotation_free_indicators": {
+    "detections": 78,
+    "images_without_detections": 0,
+    "detections_per_class": {
+      "human figure": 44,
+      "animal": 16,
+      "plant": 10,
+      "architecture": 8
+    },
+    "mean_score": 0.447,
+    "min_score": 0.1674,
+    "max_score": 0.7817,
+    "per_image": [
+      {
+        "image_id": "LSU1_0030",
+        "detections": 9,
+        "mask_coverage": 0.093,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              1,
+              5
+            ],
+            "mask_overlap_iou_between_predictions": 0.104
+          },
+          {
+            "annotations": [
+              1,
+              7
+            ],
+            "mask_overlap_iou_between_predictions": 0.908
+          },
+          {
+            "annotations": [
+              5,
+              7
+            ],
+            "mask_overlap_iou_between_predictions": 0.105
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0096",
+        "detections": 13,
+        "mask_coverage": 0.216,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              11,
+              16
+            ],
+            "mask_overlap_iou_between_predictions": 0.008
+          },
+          {
+            "annotations": [
+              12,
+              17
+            ],
+            "mask_overlap_iou_between_predictions": 0.031
+          },
+          {
+            "annotations": [
+              12,
+              19
+            ],
+            "mask_overlap_iou_between_predictions": 0.828
+          },
+          {
+            "annotations": [
+              13,
+              15
+            ],
+            "mask_overlap_iou_between_predictions": 0.023
+          },
+          {
+            "annotations": [
+              15,
+              16
+            ],
+            "mask_overlap_iou_between_predictions": 0.01
+          },
+          {
+            "annotations": [
+              17,
+              19
+            ],
+            "mask_overlap_iou_between_predictions": 0.012
+          },
+          {
+            "annotations": [
+              18,
+              21
+            ],
+            "mask_overlap_iou_between_predictions": 0.032
+          },
+          {
+            "annotations": [
+              18,
+              22
+            ],
+            "mask_overlap_iou_between_predictions": 0.004
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0110",
+        "detections": 8,
+        "mask_coverage": 0.2412,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              24,
+              30
+            ],
+            "mask_overlap_iou_between_predictions": 0.606
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0130",
+        "detections": 12,
+        "mask_coverage": 0.279,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              31,
+              35
+            ],
+            "mask_overlap_iou_between_predictions": 0.001
+          },
+          {
+            "annotations": [
+              31,
+              37
+            ],
+            "mask_overlap_iou_between_predictions": 0.012
+          },
+          {
+            "annotations": [
+              32,
+              33
+            ],
+            "mask_overlap_iou_between_predictions": 0.129
+          },
+          {
+            "annotations": [
+              32,
+              34
+            ],
+            "mask_overlap_iou_between_predictions": 0.011
+          },
+          {
+            "annotations": [
+              33,
+              36
+            ],
+            "mask_overlap_iou_between_predictions": 0.021
+          },
+          {
+            "annotations": [
+              34,
+              39
+            ],
+            "mask_overlap_iou_between_predictions": 0.084
+          },
+          {
+            "annotations": [
+              34,
+              40
+            ],
+            "mask_overlap_iou_between_predictions": 0.026
+          },
+          {
+            "annotations": [
+              35,
+              40
+            ],
+            "mask_overlap_iou_between_predictions": 0.0
+          },
+          {
+            "annotations": [
+              36,
+              38
+            ],
+            "mask_overlap_iou_between_predictions": 0.349
+          },
+          {
+            "annotations": [
+              39,
+              40
+            ],
+            "mask_overlap_iou_between_predictions": 0.308
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0160",
+        "detections": 12,
+        "mask_coverage": 0.1458,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              43,
+              44
+            ],
+            "mask_overlap_iou_between_predictions": 0.1
+          },
+          {
+            "annotations": [
+              43,
+              45
+            ],
+            "mask_overlap_iou_between_predictions": 0.065
+          },
+          {
+            "annotations": [
+              44,
+              50
+            ],
+            "mask_overlap_iou_between_predictions": 0.13
+          },
+          {
+            "annotations": [
+              45,
+              46
+            ],
+            "mask_overlap_iou_between_predictions": 0.066
+          },
+          {
+            "annotations": [
+              46,
+              47
+            ],
+            "mask_overlap_iou_between_predictions": 0.001
+          },
+          {
+            "annotations": [
+              46,
+              54
+            ],
+            "mask_overlap_iou_between_predictions": 0.001
+          },
+          {
+            "annotations": [
+              47,
+              48
+            ],
+            "mask_overlap_iou_between_predictions": 0.001
+          },
+          {
+            "annotations": [
+              47,
+              51
+            ],
+            "mask_overlap_iou_between_predictions": 0.001
+          },
+          {
+            "annotations": [
+              47,
+              54
+            ],
+            "mask_overlap_iou_between_predictions": 0.0
+          },
+          {
+            "annotations": [
+              48,
+              51
+            ],
+            "mask_overlap_iou_between_predictions": 0.874
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0010",
+        "detections": 5,
+        "mask_coverage": 0.1819,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              55,
+              56
+            ],
+            "mask_overlap_iou_between_predictions": 0.064
+          },
+          {
+            "annotations": [
+              55,
+              58
+            ],
+            "mask_overlap_iou_between_predictions": 0.018
+          },
+          {
+            "annotations": [
+              56,
+              58
+            ],
+            "mask_overlap_iou_between_predictions": 0.627
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0035",
+        "detections": 8,
+        "mask_coverage": 0.139,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              65,
+              67
+            ],
+            "mask_overlap_iou_between_predictions": 0.008
+          }
+        ]
+      },
+      {
+        "image_id": "LSU1_0197",
+        "detections": 7,
+        "mask_coverage": 0.1246,
+        "overlapping_pairs": [
+          {
+            "annotations": [
+              68,
+              71
+            ],
+            "mask_overlap_iou_between_predictions": 0.63
+          },
+          {
+            "annotations": [
+              68,
+              74
+            ],
+            "mask_overlap_iou_between_predictions": 0.001
+          },
+          {
+            "annotations": [
+              69,
+              70
+            ],
+            "mask_overlap_iou_between_predictions": 0.169
+          },
+          {
+            "annotations": [
+              69,
+              72
+            ],
+            "mask_overlap_iou_between_predictions": 0.735
+          },
+          {
+            "annotations": [
+              70,
+              72
+            ],
+            "mask_overlap_iou_between_predictions": 0.074
+          },
+          {
+            "annotations": [
+              71,
+              74
+            ],
+            "mask_overlap_iou_between_predictions": 0.0
+          }
+        ]
+      },
+      {
+        "image_id": "LSU17_0004",
+        "detections": 1,
+        "mask_coverage": 0.0216,
+        "overlapping_pairs": []
+      },
+      {
+        "image_id": "LSU29_0007",
+        "detections": 1,
+        "mask_coverage": 0.0129,
+        "overlapping_pairs": []
+      },
+      {
+        "image_id": "LSU36_0009",
+        "detections": 2,
+        "mask_coverage": 0.1398,
+        "overlapping_pairs": []
+      }
+    ],
+    "detections_detail": [
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 1,
+        "label": "human figure",
+        "score": 0.6507,
+        "mask_parts": 3,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.102
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 2,
+        "label": "human figure",
+        "score": 0.358,
+        "mask_parts": 2,
+        "largest_part_share": 0.973,
+        "box_share_of_image": 0.0186
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 3,
+        "label": "human figure",
+        "score": 0.2355,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0217
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 4,
+        "label": "human figure",
+        "score": 0.2262,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0015
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 5,
+        "label": "human figure",
+        "score": 0.2151,
+        "mask_parts": 3,
+        "largest_part_share": 0.998,
+        "box_share_of_image": 0.0107
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 6,
+        "label": "human figure",
+        "score": 0.1786,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0015
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 7,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 17,
+        "largest_part_share": 0.989,
+        "box_share_of_image": 0.1112
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 8,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0031
+      },
+      {
+        "image_id": "LSU1_0030",
+        "annotation_id": 9,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0131
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 10,
+        "label": "human figure",
+        "score": 0.7331,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0432
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 11,
+        "label": "human figure",
+        "score": 0.6962,
+        "mask_parts": 2,
+        "largest_part_share": 0.99,
+        "box_share_of_image": 0.0257
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 12,
+        "label": "human figure",
+        "score": 0.655,
+        "mask_parts": 2,
+        "largest_part_share": 0.969,
+        "box_share_of_image": 0.046
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 13,
+        "label": "human figure",
+        "score": 0.6399,
+        "mask_parts": 4,
+        "largest_part_share": 0.968,
+        "box_share_of_image": 0.0263
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 14,
+        "label": "human figure",
+        "score": 0.5413,
+        "mask_parts": 2,
+        "largest_part_share": 0.996,
+        "box_share_of_image": 0.0103
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 15,
+        "label": "human figure",
+        "score": 0.5207,
+        "mask_parts": 2,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.0148
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 16,
+        "label": "human figure",
+        "score": 0.3736,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.012
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 17,
+        "label": "human figure",
+        "score": 0.326,
+        "mask_parts": 4,
+        "largest_part_share": 0.981,
+        "box_share_of_image": 0.0422
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 18,
+        "label": "human figure",
+        "score": 0.1929,
+        "mask_parts": 2,
+        "largest_part_share": 0.994,
+        "box_share_of_image": 0.0593
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 19,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 0.989,
+        "box_share_of_image": 0.0353
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 20,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0277
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 21,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0048
+      },
+      {
+        "image_id": "LSU1_0096",
+        "annotation_id": 22,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 4,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.05
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 23,
+        "label": "human figure",
+        "score": 0.4909,
+        "mask_parts": 3,
+        "largest_part_share": 0.956,
+        "box_share_of_image": 0.0693
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 24,
+        "label": "human figure",
+        "score": 0.4697,
+        "mask_parts": 6,
+        "largest_part_share": 0.991,
+        "box_share_of_image": 0.108
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 25,
+        "label": "human figure",
+        "score": 0.2002,
+        "mask_parts": 7,
+        "largest_part_share": 0.943,
+        "box_share_of_image": 0.0653
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 26,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0277
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 27,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.0091
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 28,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 0.997,
+        "box_share_of_image": 0.008
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 29,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.023
+      },
+      {
+        "image_id": "LSU1_0110",
+        "annotation_id": 30,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 0.998,
+        "box_share_of_image": 0.1378
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 31,
+        "label": "human figure",
+        "score": 0.6511,
+        "mask_parts": 5,
+        "largest_part_share": 0.989,
+        "box_share_of_image": 0.0356
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 32,
+        "label": "human figure",
+        "score": 0.6379,
+        "mask_parts": 5,
+        "largest_part_share": 0.963,
+        "box_share_of_image": 0.0522
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 33,
+        "label": "human figure",
+        "score": 0.6285,
+        "mask_parts": 7,
+        "largest_part_share": 0.921,
+        "box_share_of_image": 0.03
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 34,
+        "label": "human figure",
+        "score": 0.4292,
+        "mask_parts": 7,
+        "largest_part_share": 0.982,
+        "box_share_of_image": 0.0591
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 35,
+        "label": "human figure",
+        "score": 0.3831,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0216
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 36,
+        "label": "human figure",
+        "score": 0.2988,
+        "mask_parts": 3,
+        "largest_part_share": 0.994,
+        "box_share_of_image": 0.0699
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 37,
+        "label": "human figure",
+        "score": 0.2487,
+        "mask_parts": 2,
+        "largest_part_share": 0.994,
+        "box_share_of_image": 0.0271
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 38,
+        "label": "human figure",
+        "score": 0.1674,
+        "mask_parts": 2,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0383
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 39,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 3,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.088
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 40,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 4,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0276
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 41,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0092
+      },
+      {
+        "image_id": "LSU1_0130",
+        "annotation_id": 42,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0268
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 43,
+        "label": "human figure",
+        "score": 0.5151,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0063
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 44,
+        "label": "human figure",
+        "score": 0.4833,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.007
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 45,
+        "label": "human figure",
+        "score": 0.4059,
+        "mask_parts": 2,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0078
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 46,
+        "label": "human figure",
+        "score": 0.3539,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0095
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 47,
+        "label": "human figure",
+        "score": 0.2877,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0073
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 48,
+        "label": "human figure",
+        "score": 0.2284,
+        "mask_parts": 6,
+        "largest_part_share": 0.994,
+        "box_share_of_image": 0.0885
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 49,
+        "label": "human figure",
+        "score": 0.2192,
+        "mask_parts": 3,
+        "largest_part_share": 0.965,
+        "box_share_of_image": 0.0598
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 50,
+        "label": "human figure",
+        "score": 0.195,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0072
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 51,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.0894
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 52,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0029
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 53,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0062
+      },
+      {
+        "image_id": "LSU1_0160",
+        "annotation_id": 54,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0255
+      },
+      {
+        "image_id": "LSU1_0010",
+        "annotation_id": 55,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0106
+      },
+      {
+        "image_id": "LSU1_0010",
+        "annotation_id": 56,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0517
+      },
+      {
+        "image_id": "LSU1_0010",
+        "annotation_id": 57,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0247
+      },
+      {
+        "image_id": "LSU1_0010",
+        "annotation_id": 58,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 2,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.0207
+      },
+      {
+        "image_id": "LSU1_0010",
+        "annotation_id": 59,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.1609
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 60,
+        "label": "human figure",
+        "score": 0.4945,
+        "mask_parts": 3,
+        "largest_part_share": 0.996,
+        "box_share_of_image": 0.0256
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 61,
+        "label": "human figure",
+        "score": 0.4413,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0221
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 62,
+        "label": "human figure",
+        "score": 0.4159,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0214
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 63,
+        "label": "human figure",
+        "score": 0.3869,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0243
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 64,
+        "label": "human figure",
+        "score": 0.3487,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0284
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 65,
+        "label": "human figure",
+        "score": 0.2042,
+        "mask_parts": 2,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0168
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 66,
+        "label": "human figure",
+        "score": 0.1929,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0374
+      },
+      {
+        "image_id": "LSU1_0035",
+        "annotation_id": 67,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0059
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 68,
+        "label": "human figure",
+        "score": 0.7817,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0477
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 69,
+        "label": "human figure",
+        "score": 0.4195,
+        "mask_parts": 3,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.0399
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 70,
+        "label": "human figure",
+        "score": 0.3294,
+        "mask_parts": 2,
+        "largest_part_share": 0.999,
+        "box_share_of_image": 0.0293
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 71,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0478
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 72,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 8,
+        "largest_part_share": 0.996,
+        "box_share_of_image": 0.0402
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 73,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 3,
+        "largest_part_share": 0.995,
+        "box_share_of_image": 0.0377
+      },
+      {
+        "image_id": "LSU1_0197",
+        "annotation_id": 74,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0322
+      },
+      {
+        "image_id": "LSU17_0004",
+        "annotation_id": 75,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.0472
+      },
+      {
+        "image_id": "LSU29_0007",
+        "annotation_id": 76,
+        "label": "animal",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.022
+      },
+      {
+        "image_id": "LSU36_0009",
+        "annotation_id": 77,
+        "label": "plant",
+        "score": 0.5,
+        "mask_parts": 7,
+        "largest_part_share": 0.997,
+        "box_share_of_image": 0.1541
+      },
+      {
+        "image_id": "LSU36_0009",
+        "annotation_id": 78,
+        "label": "architecture",
+        "score": 0.5,
+        "mask_parts": 1,
+        "largest_part_share": 1.0,
+        "box_share_of_image": 0.013
+      }
+    ]
+  },
+  "time_analysis": {
+    "mean_s": 29.35,
+    "median_s": 29.628,
+    "max_s": 36.867,
+    "images_over_30s": 5,
+    "images_over_30s_ids": [
+      "LSU1_0110",
+      "LSU1_0130",
+      "LSU1_0160",
+      "LSU1_0035",
+      "LSU1_0197"
+    ],
+    "stage_means_s": {
+      "yoloe": 3.98,
+      "florence": 18.81,
+      "sam": 6.56
+    },
+    "seconds_equals_sum_of_stages": true,
+    "max_without_florence_s": 13.163,
+    "max_if_yoloe_at_EXP-004_speed_s": 35.66,
+    "criterion": "max_seconds_per_image <= 30: NOT MET (36.867). Robust for LSU1_0035 (36.9) and LSU1_0197 (33.5); the 3 images at 30.1-31.0 s are within session noise. Model loading is excluded, so true cost is higher."
+  },
+  "plan_criteria": {
+    "architecture_and_animal_found_on_listed_element": {
+      "met": true,
+      "evidence": "donkey id 39 and foal id 40 (LSU1_0130); buildings/columns ids 22, 42, 54, 74"
+    },
+    "correct_new_non_figure_outnumber_wrong_or_merged": {
+      "met": false,
+      "correct": 14,
+      "wrong_or_duplicate": 16,
+      "unclear": 4,
+      "note": "borderline; would be met (14 vs 10) with a figure-overlap filter, see recommendation.md"
+    },
+    "no_box_covers_most_of_page_or_text": {
+      "met": true,
+      "note": "largest box 16.1% of page (id 59); id 78 is a 33-px strip along the top scan edge (wrong, not page-covering)"
+    },
+    "human_figures_identical_to_EXP-004_005": {
+      "met": true,
+      "note": "34/34 and 10/10 identical (score, bbox)"
+    },
+    "time_le_30s": {
+      "met": false,
+      "value": 36.867
+    },
+    "peak_le_4000MB": {
+      "met": true,
+      "value": 3002
+    }
+  },
+  "visual_judgement": {
+    "method": "one reviewer, numbered outlines in eval/viz/, no ground truth",
+    "animal": {
+      "total": 16,
+      "correct": [
+        39,
+        40,
+        55,
+        75
+      ],
+      "unclear": {
+        "52": "fish on plate (animal, phrase 'bird')",
+        "76": "zoomorphic initial"
+      },
+      "wrong": {
+        "7": "evangelist",
+        "19": "executioner",
+        "26": "crouching apostle",
+        "51": "Christ",
+        "71": "Christ",
+        "72": "fisherman",
+        "8": "small desk object",
+        "20": "vessel/lamp",
+        "27": "corner flower",
+        "28": "corner flower"
+      }
+    },
+    "plant": {
+      "total": 10,
+      "correct": [
+        29,
+        41,
+        56,
+        57
+      ],
+      "duplicate": [
+        58
+      ],
+      "unclear": {
+        "73": "marginal ornament",
+        "77": "floral headpiece"
+      },
+      "wrong": {
+        "21": "fragment at left edge",
+        "53": "chalice",
+        "67": "crown"
+      }
+    },
+    "architecture": {
+      "total": 8,
+      "correct": [
+        9,
+        22,
+        42,
+        54,
+        59,
+        74
+      ],
+      "partial_of_correct": [
+        9,
+        42,
+        59
+      ],
+      "wrong": {
+        "30": "Christ's mandorla",
+        "78": "strip along top page edge"
+      }
+    },
+    "lost_vs_EXP-004_005": {
+      "EXP-005 id 1": "peacock LSU1_0010 (correct animal) not found",
+      "EXP-004 ids 18,19": "corner flowers now labelled animal (27, 28)",
+      "EXP-004 id 21": "corner flower not found"
+    }
+  },
+  "figure_overlap_filter_what_if": {
+    "rule": "drop non-figure detection with mask IoU >= 0.5 to any YOLOE human figure",
+    "would_remove": [
+      7,
+      19,
+      51,
+      71,
+      72,
+      30
+    ],
+    "all_removed_judged_wrong": true,
+    "keeps": [
+      39,
+      40
+    ],
+    "note": "post-hoc analysis only; predictions not changed"
+  }
+}

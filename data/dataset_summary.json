@@ -1,0 +1,26 @@
+{
+  "images": 16,
+  "manuscripts": 5,
+  "annotated_images": 0,
+  "per_manuscript": {
+    "LSU1": 8,
+    "LSU17": 1,
+    "LSU170-766": 5,
+    "LSU29": 1,
+    "LSU36": 1
+  },
+  "per_level": {
+    "page": 8,
+    "illumination": 8
+  },
+  "per_split_level": {
+    "dev/page": 6,
+    "dev/illumination": 5,
+    "eval/illumination": 3,
+    "eval/page": 2
+  },
+  "problems": [
+    "16 images: manifest gives no rights/licence or attribution field"
+  ],
+  "updated": "2026-12-04T12:35:32+00:00"
+}

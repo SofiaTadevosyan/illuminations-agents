@@ -1,0 +1,1405 @@
+{
+  "experiment": "EXP-007",
+  "baseline": "EXP-004",
+  "note": "prediction-vs-prediction overlap, not accuracy",
+  "images": [
+    {
+      "image_id": "LSU1_0030",
+      "detections": [
+        {
+          "id": 1,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.6507,
+          "bbox": [
+            1298.0,
+            2167.5,
+            1132.3,
+            2153.3
+          ],
+          "box_share_of_image": 0.102,
+          "best_base_id": 1,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 2,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.358,
+          "bbox": [
+            3190.8,
+            741.2,
+            402.8,
+            1102.0
+          ],
+          "box_share_of_image": 0.0186,
+          "best_base_id": 2,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 3,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2355,
+          "bbox": [
+            967.8,
+            749.2,
+            445.8,
+            1164.5
+          ],
+          "box_share_of_image": 0.0217,
+          "best_base_id": 3,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 4,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2262,
+          "bbox": [
+            3420.9,
+            2027.1,
+            178.9,
+            206.8
+          ],
+          "box_share_of_image": 0.0015,
+          "best_base_id": 4,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 5,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2151,
+          "bbox": [
+            1820.6,
+            2216.5,
+            423.0,
+            602.1
+          ],
+          "box_share_of_image": 0.0107,
+          "best_base_id": 5,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 6,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.1786,
+          "bbox": [
+            975.7,
+            2027.2,
+            181.2,
+            201.2
+          ],
+          "box_share_of_image": 0.0015,
+          "best_base_id": 6,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 7,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            1264.0,
+            2055.0,
+            1154.0,
+            2305.0
+          ],
+          "box_share_of_image": 0.1112,
+          "best_base_id": 1,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.908,
+          "status": "kept"
+        },
+        {
+          "id": 8,
+          "label": "animal",
+          "prompt": "bird",
+          "score": 0.5,
+          "bbox": [
+            2386.0,
+            3233.0,
+            353.0,
+            211.0
+          ],
+          "box_share_of_image": 0.0031,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 9,
+          "label": "architecture",
+          "prompt": "arch",
+          "score": 0.5,
+          "bbox": [
+            1607.0,
+            942.0,
+            663.0,
+            471.0
+          ],
+          "box_share_of_image": 0.0131,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0096",
+      "detections": [
+        {
+          "id": 10,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.7331,
+          "bbox": [
+            3127.0,
+            2548.7,
+            614.7,
+            1712.0
+          ],
+          "box_share_of_image": 0.0432,
+          "best_base_id": 7,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 11,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.6962,
+          "bbox": [
+            2341.5,
+            2281.3,
+            588.1,
+            1062.7
+          ],
+          "box_share_of_image": 0.0257,
+          "best_base_id": 8,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 12,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.655,
+          "bbox": [
+            2165.2,
+            749.2,
+            784.1,
+            1426.2
+          ],
+          "box_share_of_image": 0.046,
+          "best_base_id": 9,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 13,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.6399,
+          "bbox": [
+            1425.5,
+            1961.2,
+            584.0,
+            1096.1
+          ],
+          "box_share_of_image": 0.0263,
+          "best_base_id": 10,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 14,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.5413,
+          "bbox": [
+            2811.3,
+            3082.1,
+            386.7,
+            651.0
+          ],
+          "box_share_of_image": 0.0103,
+          "best_base_id": 11,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 15,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.5207,
+          "bbox": [
+            1479.8,
+            2894.0,
+            502.9,
+            718.3
+          ],
+          "box_share_of_image": 0.0148,
+          "best_base_id": 12,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 16,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3736,
+          "bbox": [
+            1941.8,
+            2643.0,
+            416.1,
+            702.2
+          ],
+          "box_share_of_image": 0.012,
+          "best_base_id": 13,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 17,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.326,
+          "bbox": [
+            2720.5,
+            867.0,
+            771.0,
+            1332.1
+          ],
+          "box_share_of_image": 0.0422,
+          "best_base_id": 14,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 18,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.1929,
+          "bbox": [
+            555.7,
+            1804.8,
+            847.9,
+            1701.4
+          ],
+          "box_share_of_image": 0.0593,
+          "best_base_id": 15,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 19,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            2156.0,
+            753.0,
+            714.0,
+            1204.0
+          ],
+          "box_share_of_image": 0.0353,
+          "best_base_id": 9,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.828,
+          "status": "kept"
+        },
+        {
+          "id": 20,
+          "label": "animal",
+          "prompt": "bird",
+          "score": 0.5,
+          "bbox": [
+            1821.0,
+            3660.0,
+            1053.0,
+            639.0
+          ],
+          "box_share_of_image": 0.0277,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 21,
+          "label": "plant",
+          "prompt": "plant",
+          "score": 0.5,
+          "bbox": [
+            420.0,
+            2953.0,
+            276.0,
+            424.0
+          ],
+          "box_share_of_image": 0.0048,
+          "best_base_id": 15,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.032,
+          "status": "new"
+        },
+        {
+          "id": 22,
+          "label": "architecture",
+          "prompt": "arch",
+          "score": 0.5,
+          "bbox": [
+            779.0,
+            833.0,
+            1146.0,
+            1061.0
+          ],
+          "box_share_of_image": 0.05,
+          "best_base_id": 15,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.004,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0110",
+      "detections": [
+        {
+          "id": 23,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4909,
+          "bbox": [
+            786.5,
+            1621.8,
+            815.1,
+            2044.1
+          ],
+          "box_share_of_image": 0.0693,
+          "best_base_id": 16,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 24,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4697,
+          "bbox": [
+            1723.7,
+            1459.4,
+            1155.6,
+            2246.9
+          ],
+          "box_share_of_image": 0.108,
+          "best_base_id": 17,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 25,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2002,
+          "bbox": [
+            2890.5,
+            1668.9,
+            807.6,
+            1942.7
+          ],
+          "box_share_of_image": 0.0653,
+          "best_base_id": 20,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 26,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            2486.0,
+            3854.0,
+            1199.0,
+            555.0
+          ],
+          "box_share_of_image": 0.0277,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 27,
+          "label": "animal",
+          "prompt": "bird",
+          "score": 0.5,
+          "bbox": [
+            430.0,
+            304.0,
+            492.0,
+            447.0
+          ],
+          "box_share_of_image": 0.0091,
+          "best_base_id": 18,
+          "best_base_label": "plant",
+          "best_base_iou": 0.762,
+          "status": "kept"
+        },
+        {
+          "id": 28,
+          "label": "animal",
+          "prompt": "bird",
+          "score": 0.5,
+          "bbox": [
+            3619.0,
+            410.0,
+            452.0,
+            427.0
+          ],
+          "box_share_of_image": 0.008,
+          "best_base_id": 19,
+          "best_base_label": "plant",
+          "best_base_iou": 0.844,
+          "status": "kept"
+        },
+        {
+          "id": 29,
+          "label": "plant",
+          "prompt": "tree",
+          "score": 0.5,
+          "bbox": [
+            1175.0,
+            918.0,
+            633.0,
+            873.0
+          ],
+          "box_share_of_image": 0.023,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 30,
+          "label": "architecture",
+          "prompt": "arch",
+          "score": 0.5,
+          "bbox": [
+            1564.0,
+            1336.0,
+            1341.0,
+            2470.0
+          ],
+          "box_share_of_image": 0.1378,
+          "best_base_id": 17,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.606,
+          "status": "kept"
+        }
+      ],
+      "baseline_not_matched": [
+        {
+          "id": 21,
+          "label": "plant",
+          "score": 0.1631
+        }
+      ]
+    },
+    {
+      "image_id": "LSU1_0130",
+      "detections": [
+        {
+          "id": 31,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.6511,
+          "bbox": [
+            2629.5,
+            3018.9,
+            565.8,
+            1489.7
+          ],
+          "box_share_of_image": 0.0356,
+          "best_base_id": 22,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 32,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.6379,
+          "bbox": [
+            1853.5,
+            952.7,
+            662.6,
+            1866.7
+          ],
+          "box_share_of_image": 0.0522,
+          "best_base_id": 23,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 33,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.6285,
+          "bbox": [
+            2318.3,
+            1383.9,
+            483.4,
+            1470.6
+          ],
+          "box_share_of_image": 0.03,
+          "best_base_id": 24,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 34,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4292,
+          "bbox": [
+            1124.4,
+            1796.9,
+            785.9,
+            1782.1
+          ],
+          "box_share_of_image": 0.0591,
+          "best_base_id": 25,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 35,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3831,
+          "bbox": [
+            1917.7,
+            3854.4,
+            767.6,
+            665.7
+          ],
+          "box_share_of_image": 0.0216,
+          "best_base_id": 26,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 36,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2988,
+          "bbox": [
+            2620.1,
+            1373.1,
+            1086.2,
+            1523.2
+          ],
+          "box_share_of_image": 0.0699,
+          "best_base_id": 27,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 37,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2487,
+          "bbox": [
+            3167.6,
+            3023.7,
+            431.1,
+            1487.1
+          ],
+          "box_share_of_image": 0.0271,
+          "best_base_id": 28,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 38,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.1674,
+          "bbox": [
+            3188.6,
+            1211.9,
+            531.1,
+            1707.2
+          ],
+          "box_share_of_image": 0.0383,
+          "best_base_id": 29,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 39,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            738.0,
+            2970.0,
+            1721.0,
+            1211.0
+          ],
+          "box_share_of_image": 0.088,
+          "best_base_id": 25,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.084,
+          "status": "new"
+        },
+        {
+          "id": 40,
+          "label": "animal",
+          "prompt": "bird",
+          "score": 0.5,
+          "bbox": [
+            1068.0,
+            3497.0,
+            989.0,
+            661.0
+          ],
+          "box_share_of_image": 0.0276,
+          "best_base_id": 25,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.026,
+          "status": "new"
+        },
+        {
+          "id": 41,
+          "label": "plant",
+          "prompt": "plant",
+          "score": 0.5,
+          "bbox": [
+            1371.0,
+            1039.0,
+            321.0,
+            676.0
+          ],
+          "box_share_of_image": 0.0092,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 42,
+          "label": "architecture",
+          "prompt": "arch",
+          "score": 0.5,
+          "bbox": [
+            840.0,
+            360.0,
+            672.0,
+            945.0
+          ],
+          "box_share_of_image": 0.0268,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0160",
+      "detections": [
+        {
+          "id": 43,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.5151,
+          "bbox": [
+            2383.5,
+            1719.0,
+            324.0,
+            469.1
+          ],
+          "box_share_of_image": 0.0063,
+          "best_base_id": 30,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 44,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4833,
+          "bbox": [
+            2635.0,
+            1808.4,
+            368.0,
+            459.2
+          ],
+          "box_share_of_image": 0.007,
+          "best_base_id": 31,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 45,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4059,
+          "bbox": [
+            2092.9,
+            1622.1,
+            346.7,
+            543.5
+          ],
+          "box_share_of_image": 0.0078,
+          "best_base_id": 32,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 46,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3539,
+          "bbox": [
+            1770.4,
+            1582.0,
+            386.4,
+            592.2
+          ],
+          "box_share_of_image": 0.0095,
+          "best_base_id": 33,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 47,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2877,
+          "bbox": [
+            1376.4,
+            1785.7,
+            398.7,
+            440.5
+          ],
+          "box_share_of_image": 0.0073,
+          "best_base_id": 34,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 48,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2284,
+          "bbox": [
+            792.6,
+            1322.5,
+            946.9,
+            2260.5
+          ],
+          "box_share_of_image": 0.0885,
+          "best_base_id": 35,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 49,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2192,
+          "bbox": [
+            2845.7,
+            3011.1,
+            943.9,
+            1531.0
+          ],
+          "box_share_of_image": 0.0598,
+          "best_base_id": 36,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 50,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.195,
+          "bbox": [
+            2874.6,
+            1941.5,
+            371.5,
+            471.4
+          ],
+          "box_share_of_image": 0.0072,
+          "best_base_id": 37,
+          "best_base_label": "human figure",
+          "best_base_iou": 1.0,
+          "status": "kept"
+        },
+        {
+          "id": 51,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            789.0,
+            1319.0,
+            954.0,
+            2266.0
+          ],
+          "box_share_of_image": 0.0894,
+          "best_base_id": 35,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.874,
+          "status": "kept"
+        },
+        {
+          "id": 52,
+          "label": "animal",
+          "prompt": "bird",
+          "score": 0.5,
+          "bbox": [
+            2137.0,
+            2702.0,
+            367.0,
+            188.0
+          ],
+          "box_share_of_image": 0.0029,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 53,
+          "label": "plant",
+          "prompt": "tree",
+          "score": 0.5,
+          "bbox": [
+            1702.0,
+            2812.0,
+            294.0,
+            506.0
+          ],
+          "box_share_of_image": 0.0062,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 54,
+          "label": "architecture",
+          "prompt": "column",
+          "score": 0.5,
+          "bbox": [
+            1564.0,
+            748.0,
+            545.0,
+            1132.0
+          ],
+          "box_share_of_image": 0.0255,
+          "best_base_id": 33,
+          "best_base_label": "human figure",
+          "best_base_iou": 0.001,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0010",
+      "detections": [
+        {
+          "id": 55,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            415.0,
+            2610.0,
+            530.0,
+            478.0
+          ],
+          "box_share_of_image": 0.0106,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 56,
+          "label": "plant",
+          "prompt": "tree",
+          "score": 0.5,
+          "bbox": [
+            422.0,
+            2638.0,
+            674.0,
+            1836.0
+          ],
+          "box_share_of_image": 0.0517,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 57,
+          "label": "plant",
+          "prompt": "plant",
+          "score": 0.5,
+          "bbox": [
+            3647.0,
+            3060.0,
+            420.0,
+            1406.0
+          ],
+          "box_share_of_image": 0.0247,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 58,
+          "label": "plant",
+          "prompt": "flower",
+          "score": 0.5,
+          "bbox": [
+            420.0,
+            2820.0,
+            679.0,
+            729.0
+          ],
+          "box_share_of_image": 0.0207,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 59,
+          "label": "architecture",
+          "prompt": "arch",
+          "score": 0.5,
+          "bbox": [
+            1115.0,
+            812.0,
+            2504.0,
+            1538.0
+          ],
+          "box_share_of_image": 0.1609,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0035",
+      "detections": [
+        {
+          "id": 60,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4945,
+          "bbox": [
+            1696.9,
+            2498.5,
+            539.2,
+            1152.4
+          ],
+          "box_share_of_image": 0.0256,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 61,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4413,
+          "bbox": [
+            1686.5,
+            1510.0,
+            556.1,
+            964.7
+          ],
+          "box_share_of_image": 0.0221,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 62,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4159,
+          "bbox": [
+            1718.5,
+            3771.9,
+            501.6,
+            1032.5
+          ],
+          "box_share_of_image": 0.0214,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 63,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3869,
+          "bbox": [
+            1722.9,
+            106.3,
+            494.0,
+            1194.6
+          ],
+          "box_share_of_image": 0.0243,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 64,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3487,
+          "bbox": [
+            3360.5,
+            2916.0,
+            556.5,
+            1237.4
+          ],
+          "box_share_of_image": 0.0284,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 65,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.2042,
+          "bbox": [
+            3432.8,
+            1974.2,
+            450.5,
+            906.3
+          ],
+          "box_share_of_image": 0.0168,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 66,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.1929,
+          "bbox": [
+            3371.7,
+            107.4,
+            579.4,
+            1564.9
+          ],
+          "box_share_of_image": 0.0374,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 67,
+          "label": "plant",
+          "prompt": "flower",
+          "score": 0.5,
+          "bbox": [
+            3421.0,
+            1689.0,
+            471.0,
+            304.0
+          ],
+          "box_share_of_image": 0.0059,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU1_0197",
+      "detections": [
+        {
+          "id": 68,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.7817,
+          "bbox": [
+            587.0,
+            2933.1,
+            716.1,
+            1775.0
+          ],
+          "box_share_of_image": 0.0477,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 69,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.4195,
+          "bbox": [
+            2290.1,
+            3200.9,
+            1156.1,
+            919.7
+          ],
+          "box_share_of_image": 0.0399,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 70,
+          "label": "human figure",
+          "prompt": "person",
+          "score": 0.3294,
+          "bbox": [
+            1811.7,
+            3154.8,
+            800.7,
+            977.1
+          ],
+          "box_share_of_image": 0.0293,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 71,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            583.0,
+            2937.0,
+            718.0,
+            1775.0
+          ],
+          "box_share_of_image": 0.0478,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 72,
+          "label": "animal",
+          "prompt": "horse",
+          "score": 0.5,
+          "bbox": [
+            2293.0,
+            3199.0,
+            1156.0,
+            928.0
+          ],
+          "box_share_of_image": 0.0402,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 73,
+          "label": "plant",
+          "prompt": "plant",
+          "score": 0.5,
+          "bbox": [
+            3449.0,
+            366.0,
+            576.0,
+            1744.0
+          ],
+          "box_share_of_image": 0.0377,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 74,
+          "label": "architecture",
+          "prompt": "column",
+          "score": 0.5,
+          "bbox": [
+            1195.0,
+            3087.0,
+            563.0,
+            1525.0
+          ],
+          "box_share_of_image": 0.0322,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU17_0004",
+      "detections": [
+        {
+          "id": 75,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            206.0,
+            393.0,
+            610.0,
+            1687.0
+          ],
+          "box_share_of_image": 0.0472,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU29_0007",
+      "detections": [
+        {
+          "id": 76,
+          "label": "animal",
+          "prompt": "donkey",
+          "score": 0.5,
+          "bbox": [
+            352.0,
+            2069.0,
+            415.0,
+            553.0
+          ],
+          "box_share_of_image": 0.022,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    },
+    {
+      "image_id": "LSU36_0009",
+      "detections": [
+        {
+          "id": 77,
+          "label": "plant",
+          "prompt": "flower",
+          "score": 0.5,
+          "bbox": [
+            507.0,
+            241.0,
+            978.0,
+            714.0
+          ],
+          "box_share_of_image": 0.1541,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        },
+        {
+          "id": 78,
+          "label": "architecture",
+          "prompt": "arch",
+          "score": 0.5,
+          "bbox": [
+            0.0,
+            0.0,
+            1791.0,
+            33.0
+          ],
+          "box_share_of_image": 0.013,
+          "best_base_id": null,
+          "best_base_label": null,
+          "best_base_iou": 0.0,
+          "status": "new"
+        }
+      ],
+      "baseline_not_matched": []
+    }
+  ]
+}

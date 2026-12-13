@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------------------
+# What is published:     configs, prompts, agent/skill definitions, scripts, experiment
+#                        plans/configs/run.py, predictions.json (COCO model output),
+#                        run_log.csv, eval/metrics.json, errors.md, recommendation.md,
+#                        validation.json, compare_*.json, leaderboard.csv, manifest_sources.csv
+#                        (manifest URLs), metadata.csv, splits.json, pre-annotations and the text logs in logs/.
+# What is NOT published: credentials, model weights, caches, environments and every
+#                        manuscript image or image derivative (overlays, viz), because the
+#                        IIIF manifests carry no rights/licence statement (see README, Dataset).
+#                        The cached UCLA manifest JSON files are excluded for the same reason.
+# ---------------------------------------------------------------------------
+
+# --- credentials / local settings -----------------------------------------
+.env
+.env.*
+*.pem
+*.key
+.netrc
+credentials*.json
+*token*.json
+*secret*
+.claude/settings.local.json
+.claude/.credentials.json
+
+# --- Python / uv environments and caches -----------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.huggingface/
+runs/
+
+# --- model weights (downloaded automatically on first use, see README) ------
+.weights/
+weights/
+*.pt
+*.pth
+*.ts
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+*.engine
+
+# --- manuscript images and image derivatives (no confirmed redistribution permission)
+data/images/*
+!data/images/.gitkeep
+results/*/overlays/
+results/*/eval/viz/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.webp
+*.bmp
+
+# --- cached UCLA IIIF manifests (redistribution unconfirmed; URLs kept in data/manifest_sources.csv)
+data/manifests/*
+!data/manifests/.gitkeep
+
+# --- raw Claude Code session streams (may contain session metadata) --------
+logs/*.jsonl
+
+# --- local reproduction runs and annotation work copies ---------------------
+results/repro-*/
+work/

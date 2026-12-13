@@ -1,0 +1,18 @@
+# Feedback-loop budget and acceptance criteria (read by the orchestrator and evaluator).
+budget:
+  max_experiments: 6          # per session; ask the user before exceeding
+  patience: 2                 # stop after N experiments without improvement
+  min_improvement: 0.02       # on the key metric
+
+key_metric: mask_AP50         # penalises missed objects (unlike matched-instance IoU)
+
+acceptance:                   # all must hold on the dev split to accept a pipeline
+  mask_AP50: 0.40
+  recall_at_50: 0.50
+  f1_at_50: 0.45
+  max_seconds_per_image: 30
+  max_peak_memory_mb: 4000
+
+splits:
+  dev_for_decisions: dev      # the loop is driven by dev manuscripts only
+  final_report: eval          # held-out manuscripts, scored once on the selected pipeline
