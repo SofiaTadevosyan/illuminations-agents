@@ -351,7 +351,28 @@ Pre-annotations from every experiment are in `data/pre_annotations/EXP-###/` (CO
 **not** ground truth). Step-by-step human correction instructions:
 [`docs/PRE_ANNOTATION_CORRECTION.md`](docs/PRE_ANNOTATION_CORRECTION.md).
 
-## 13. Repository layout
+## 13. Live demonstration and prompt engineering
+
+A reproducible live demonstration of the agentic loop on **3 dev images** with **at most 2 demo
+experiments** (`EXP-D01` baseline, then `EXP-D02` chosen from the evaluator's actual recommendation).
+Its outputs stay separate from the seven historical experiments (`experiments/EXP-D0N/`,
+`results/EXP-D0N/`, git-ignored). Their leaderboard rows go to a separate, git-ignored
+`results/demo_leaderboard.csv` (`scripts/eval/evaluate.py` routes every `EXP-D*` id there), so
+`results/leaderboard.csv` and every other historical file stay unmodified.
+
+| material | purpose |
+|---|---|
+| [`docs/LIVE_DEMONSTRATION.md`](docs/LIVE_DEMONSTRATION.md) | step-by-step presenter guide for Colab + Claude Code, with integrity check |
+| [`prompts/prompting_methodology.md`](prompts/prompting_methodology.md) | the PRECIS framework (Problématique/Public, Ressources, Exemples, Critères de réussite, Instructions, Sortie) and how it maps onto the architecture |
+| [`prompts/demo/01_architecture.md`](prompts/demo/01_architecture.md) | stage 1: architecture and guard-rails |
+| [`prompts/demo/02_dataset.md`](prompts/demo/02_dataset.md) | stage 2: dataset verification (downloader) |
+| [`prompts/demo/03_baseline_segmentation.md`](prompts/demo/03_baseline_segmentation.md) | stage 3: baseline EXP-D01 (detector → evaluator) |
+| [`prompts/demo/04_adaptive_experiment.md`](prompts/demo/04_adaptive_experiment.md) | stage 4: EXP-D02 from the evaluator's feedback |
+| [`prompts/demo/05_final_evaluation.md`](prompts/demo/05_final_evaluation.md) | stage 5: final evaluation, decision, integrity check |
+| [`notebooks/live_demo.ipynb`](notebooks/live_demo.ipynb) | read-only viewer: live overlays, class-by-class masks, comparison, evaluator outputs, historical reference |
+| [`prompts/historical_prompts.md`](prompts/historical_prompts.md) | the historical prompts recovered verbatim, and the ones that are missing |
+
+## 14. Repository layout
 
 ```
 CLAUDE.md, AGENTS.md          orchestrator instructions, shared rules
@@ -370,7 +391,10 @@ results/leaderboard.csv       one row per run (accuracy columns empty: not measu
 scripts/segment.py            FINAL pipeline (+ segment_config.yaml)
 scripts/data/, scripts/eval/  downloader and evaluator tools
 scripts/verify_architecture.py
-prompts/delegation_test.md
+prompts/                      delegation_test.md, historical_prompts.md, prompting_methodology.md,
+                              demo/01..05_*.md (PRECIS demo prompts)
+notebooks/live_demo.ipynb     live-demo viewer (read-only)
 logs/                         orchestrator_log.md (decisions), detector/downloader/evaluator .log
-docs/                         EXPERIMENTS.md, ANNOTATION_GUIDELINES.md, PRE_ANNOTATION_CORRECTION.md
+docs/                         EXPERIMENTS.md, ANNOTATION_GUIDELINES.md, PRE_ANNOTATION_CORRECTION.md,
+                              LIVE_DEMONSTRATION.md
 ```

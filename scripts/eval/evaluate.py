@@ -1,5 +1,8 @@
 """Annotation-free indicators and cost checks. Stops if ground truth exists (accuracy scoring not implemented yet).
-  uv run python scripts/eval/evaluate.py EXP-001 [EXP-002 ...] [--split=eval]   (default split: dev)"""
+  uv run python scripts/eval/evaluate.py EXP-001 [EXP-002 ...] [--split=eval]   (default split: dev)
+Leaderboard: live-demonstration ids (starting with "EXP-D", matched case-insensitively after stripping whitespace,
+e.g. EXP-D01, exp-d01, Exp-D02) upsert into results/demo_leaderboard.csv and never read or write
+results/leaderboard.csv; all other ids use results/leaderboard.csv."""
 import csv
 import json
 import sys
@@ -16,6 +19,13 @@ ACC = ["mask_AP50", "mask_AP50_95", "box_AP50", "precision_at_50", "recall_at_50
        "matched_mask_IoU", "pixel_IoU"]
 COLS = ["exp_id", "split", "models", "mask_AP50", "mask_AP50_95", "precision", "recall", "F1", "pixel_IoU",
         "s_per_img", "peak_mb", "accepted"]
+
+
+def leaderboard_path(exp):
+    """Demo experiments (EXP-D*, case-insensitive, e.g. EXP-D01 / exp-d01 / Exp-D02) go to a separate board
+    so the historical leaderboard is never touched; all other ids use results/leaderboard.csv."""
+    demo = exp.strip().upper().startswith("EXP-D")
+    return ROOT / ("results/demo_leaderboard.csv" if demo else "results/leaderboard.csv")
 
 
 def evaluate(exp, split="dev"):
@@ -67,7 +77,7 @@ def evaluate(exp, split="dev"):
                "per_image": per_image, "detections_detail": dets}}
     (ROOT / "results" / exp / "eval/metrics.json").write_text(json.dumps(out, indent=2))
 
-    board = ROOT / "results/leaderboard.csv"
+    board = leaderboard_path(exp)
     old = list(csv.DictReader(open(board, newline=""))) if board.exists() else []
     row = dict.fromkeys(COLS, "") | {
         "exp_id": exp, "split": split, "models": "+".join(sorted({a["model"] for a in d["annotations"]})),

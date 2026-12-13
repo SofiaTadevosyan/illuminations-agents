@@ -101,3 +101,14 @@
 - No LICENSE added (user instruction).
 - git init (branch main); 148 files staged after review: no credentials, weights, images or image derivatives, manifests, binaries or session streams; 6.6 MB total, largest file 0.96 MB. Absolute Colab paths remain in logs/detector.log (kept as execution record).
 - First commit made with a placeholder author identity (no git identity configured; noreply address not provided). To be re-authored by the user before pushing.
+
+## 2026-12-13T09:45:00Z Live-demonstration materials prepared (no experiment run, no commit)
+- Created: prompts/historical_prompts.md (verbatim prompts of 2026-12-13 from the session transcript; 2026-12-04/08 prompts and all subagent delegation messages marked missing, only log summaries quoted), prompts/prompting_methodology.md (PRECIS), prompts/demo/01..05_*.md, docs/LIVE_DEMONSTRATION.md, notebooks/live_demo.ipynb; README §13 links; .gitignore ignores EXP-D* outputs.
+- Demo design: ids EXP-D01/EXP-D02 (inside existing agent write scopes EXP-*); 3 dev images LSU1_0035, LSU1_0197, LSU1_0130; EXP-D02 prompt contains no change and must cite results/EXP-D01/eval/recommendation.md (rank N); no promotion, no eval split.
+- Known side effect of the demo: scripts/eval/evaluate.py upserts EXP-D0N rows into results/leaderboard.csv; the presenter restores the file after the demo (guide step 6).
+- Verified: static check passed; notebook functions tested headless on historical runs (read-only, no repository writes); all referenced paths exist; no historical file differs from HEAD.
+
+## 2026-12-13 Demo leaderboard separated (no experiment run, no commit)
+- Supersedes the "known side effect" line above: scripts/eval/evaluate.py (changed by the evaluator) routes every EXP-D* id, case-insensitively, to the git-ignored results/demo_leaderboard.csv; results/leaderboard.csv is never read or written for demo ids.
+- Updated: evaluator.md and segmentation-evaluation skill (write scope + results/demo_leaderboard.csv), .gitignore, README §13, docs/LIVE_DEMONSTRATION.md, prompts/demo/03..05, notebooks/live_demo.ipynb (integrity check).
+- Verified statically: py_compile, routing check (EXP-D01, exp-d01, Exp-D02 → demo board; EXP-001, exp-007, FINAL-eval → historical board), verify_architecture.py passed; no historical file differs from HEAD; pending files scanned for credentials/personal data: none.

@@ -18,7 +18,7 @@ You are the **evaluator** subagent. Read `AGENTS.md` for shared context.
 
 ## Permissions
 - May write only: `scripts/eval/`, `results/EXP-*/eval/`, `results/leaderboard.csv`,
-  `logs/evaluator.log`.
+  `results/demo_leaderboard.csv` (live-demonstration `EXP-D*` rows only), `logs/evaluator.log`.
 - Read-only: `data/annotations/` (verified ground truth), `data/pre_annotations/`,
   `data/examples/`, `results/EXP-*/predictions.json`,
   experiment scripts. (No Edit tool is granted on purpose.)

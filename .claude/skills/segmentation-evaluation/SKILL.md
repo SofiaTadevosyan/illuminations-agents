@@ -11,7 +11,7 @@ Give the orchestrator comparable numbers per experiment and a clear
 
 ## Permitted operations
 - Write/modify `scripts/eval/evaluate.py`; write `results/EXP-###/eval/metrics.json`;
-  append to `results/leaderboard.csv`.
+  append to `results/leaderboard.csv` (or `results/demo_leaderboard.csv` for `EXP-D*` demo ids).
 - Not permitted: editing predictions or ground truth, changing score thresholds after
   the fact to raise results (report a threshold sweep separately if useful), running models,
   using `data/pre_annotations/` as ground truth.
@@ -33,7 +33,8 @@ verified ground truth in `data/annotations/` (COCO), `data/splits.json`,
    **penalises missed objects**; report both, never (a) alone.
 5. **Cost**: mean and max seconds per image and peak memory (MB) from `run_log.csv`.
 6. Compare with `acceptance` in `configs/experiment.yaml`; output each criterion as met/not met.
-7. Append to `results/leaderboard.csv`: exp_id, split, models, mask_AP50, mask_AP50_95,
+7. Append to `results/leaderboard.csv` (live-demonstration ids `EXP-D*` go to
+   `results/demo_leaderboard.csv` instead, never to the historical board): exp_id, split, models, mask_AP50, mask_AP50_95,
    precision, recall, F1, pixel_IoU, s_per_img, peak_mb, accepted.
 8. No verified ground truth for the split: do not compute accuracy metrics. Report only
    annotation-free indicators (detections per class, mean score, mask coverage,

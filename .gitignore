@@ -2,7 +2,8 @@
 # What is published:     configs, prompts, agent/skill definitions, scripts, experiment
 #                        plans/configs/run.py, predictions.json (COCO model output),
 #                        run_log.csv, eval/metrics.json, errors.md, recommendation.md,
-#                        validation.json, compare_*.json, leaderboard.csv, manifest_sources.csv
+#                        validation.json, compare_*.json, leaderboard.csv (historical study only;
+#                        the demo board results/demo_leaderboard.csv is ignored), manifest_sources.csv
 #                        (manifest URLs), metadata.csv, splits.json, pre-annotations and the text logs in logs/.
 # What is NOT published: credentials, model weights, caches, environments and every
 #                        manuscript image or image derivative (overlays, viz), because the
@@ -70,3 +71,9 @@ logs/*.jsonl
 # --- local reproduction runs and annotation work copies ---------------------
 results/repro-*/
 work/
+
+# --- live-demonstration outputs (EXP-D01/EXP-D02; kept on Drive, not part of the historical study)
+experiments/EXP-D*/
+results/EXP-D*/
+data/pre_annotations/EXP-D*/
+results/demo_leaderboard.csv
